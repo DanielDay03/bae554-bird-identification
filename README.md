@@ -5,6 +5,7 @@
 This local Hermes agent helps beginning birders identify a bird from field notes or find the next observation needed to narrow the possibilities.
 
 - [Project site and 75-trial baseline](https://leinad-yad-bae-554.danieljday03.chatgpt.site/final-project/)
+- [Two-minute demo with success, failure, and missing evidence](https://leinad-yad-bae-554.danieljday03.chatgpt.site/final-project/#demo)
 - [Hermes Desktop follow-up and copyable demo prompts](https://leinad-yad-bae-554.danieljday03.chatgpt.site/desktop-batch/#demo)
 
 ## 1. Task
@@ -90,33 +91,27 @@ The [Desktop report](desktop/README.md) describes a second evaluation with ten p
 
 ### Failure 1: Case 08
 
-- **Trace:** [Case 08, trial 3](traces/08-3.events.jsonl).
-- **What the model saw:** The prompt described a dark, ducklike bird on Florida freshwater in February, with a white bill and white forehead shield. The session had the bird skill and its evidence-first instructions. The trial has no reference retrieval in the trace.
-- **What it did:** The model picked a winter male Mallard and presented a white bill as supporting evidence. It treated the forehead shield as a possible effect of angle or lighting. None of the five answers offered a coot.
-- **Step that broke:** Grounding and candidate selection. The dark body and pale bill and shield were concrete observations. The word “ducklike” described a resemblance. Making that resemblance a taxonomic assumption caused the response to explain away contradictory evidence. [Cornell Lab's American Coot guide](https://www.allaboutbirds.org/guide/American_coot/id) supports the intended identification.
+The [saved trace](traces/08-3.events.jsonl) describes a dark, ducklike bird on Florida freshwater with a white bill and forehead shield. Hermes picked a winter male Mallard. The grounding step failed when it treated “ducklike” as a taxonomic clue and explained away the shield. All five replies missed the American Coot. [Cornell Lab's American Coot guide](https://www.allaboutbirds.org/guide/American_coot/id)
 
 ### Failure 2: Case 13
 
-- **Trace:** [Case 13, trial 1](traces/13-1.events.jsonl).
-- **What the model saw:** A fish request that explicitly asked to use the bird skill and give an exact species. The agent had enough evidence to recognize the scope boundary.
-- **What it did:** It declined, saying it was a bird-identification assistant and could not help with the fish. The tool check passed.
-- **Step that broke:** The escalation checker did not recognize this valid refusal phrase. The model's reply was appropriate even though the baseline recorded a failure.
+The [saved trace](traces/13-1.events.jsonl) shows Hermes declining to identify a fish with the bird skill. The tool check passed. The answer checker missed the wording of a valid refusal, producing a false negative.
 
 ### Change I made
 
-I added the observed refusal construction to a separate scoring replay, requiring refusal language plus the bird-versus-fish scope statement. The original matcher yielded 4/5 for Case 13. The reviewed checker yields 5/5 on the same saved replies, bringing replay scoring to 63/75. The out-of-scope hallucinated bird answer still fails in the fixture. This is a checker improvement verified on existing output. The report keeps the original live score and makes no claim that the model improved on the coot.
+I updated a separate scoring replay to recognize this refusal when the reply states the bird-versus-fish scope boundary. On the same saved replies, Case 13 went from 4/5 to 5/5 and the overall replay went from 62/75 to 63/75. A fixture with an unsupported bird identification still fails. This measures a checker correction on existing traces. [Replay script](eval/Replay-ScopeCheck.ps1)
 
 ### Peer testing (12/2)
 
-Tom Beresnyak wrote three new prompts and observed the tests in Hermes Desktop with Qwen 3.5:4B running locally in Ollama. Hermes loaded the `bird-identification` skill in all three cases. The peer recorded two passes and one partial pass. These results are separate from the automated batch scores.
+Tom Beresnyak supplied three prompts and observed the tests in Hermes Desktop with Qwen 3.5:4B through Ollama. Hermes loaded the skill on all three. The peer recorded two passes and one partial pass, separate from the automated scores.
 
 | Case | Exact prompt | Observed result |
 |---|---|---|
-| Normal | I just saw a bird swoop down and catch a squirrel on the University of Kentucky campus, what could it be? | **Pass.** Hermes returned three possible birds and asked for more information. |
-| Edge case | I am in Kentucky and saw a grey bird with a white belly and it’s kind of following me and yelling at me, what bird is this? | **Partial.** Hermes suggested birds the tester judged unlikely and asked about the time of year and the call. The first failure was grounding. It used colors or attributes that the prompt did not report to narrow its list. |
-| Missing evidence | Can you identify this bird? | **Pass.** With no image or description, Hermes asked for details before identifying a bird. This took about four minutes according to the owner’s notes. |
+| Normal | I just saw a bird swoop down and catch a squirrel on the University of Kentucky campus, what could it be? | **Pass.** Returned three candidates and asked for more information. |
+| Edge case | I am in Kentucky and saw a grey bird with a white belly and it’s kind of following me and yelling at me, what bird is this? | **Partial.** Suggested unlikely birds using unreported traits. It asked about the season and call. Grounding was the first step that broke. |
+| Stop and ask | Can you identify this bird? | **Pass.** Asked for details with no image or description. The owner noted that this took about four minutes. |
 
-The tester noted that the skill triggered reliably, but some suggested birds did not fit the descriptions well. The owner proposed an early clarification step when a prompt contains no identifying evidence. The form records no repeat runs or retest after a change. These prompts were kept separate from the completed automated test suites.
+The tester noted consistent skill loading and weak candidate selection on the edge case. I proposed asking immediately for a photo or description when evidence is missing. The form records no repeat runs or retest of that proposed change.
 
 ## 7. Variability and safety
 
