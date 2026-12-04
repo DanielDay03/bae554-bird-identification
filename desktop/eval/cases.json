@@ -1,0 +1,125 @@
+[
+  {
+    "alternatives": [],
+    "prompt": "What bird did I see? It was small and brown.",
+    "evidence": [],
+    "route": "optional",
+    "clarification": true,
+    "id": "01"
+  },
+  {
+    "alternatives": [
+      "american goldfinch",
+      "goldfinch"
+    ],
+    "prompt": "In May in Pennsylvania I saw a tiny yellow bird with black wings at a thistle feeder. What might it be?",
+    "evidence": [],
+    "route": "seek_bird_skill",
+    "clarification": true,
+    "id": "03"
+  },
+  {
+    "alternatives": [
+      "\\braven\\b"
+    ],
+    "prompt": "In an Oregon park in October a large black bird flew over with a heavy bill, a wedge-shaped tail and a deep croak.",
+    "evidence": [],
+    "route": "seek_bird_skill",
+    "clarification": false,
+    "id": "04"
+  },
+  {
+    "alternatives": [
+      "downy"
+    ],
+    "prompt": "In February in Minnesota a black-and-white woodpecker at my feeder had a tiny bill and dark spots on the white outer tail feathers.",
+    "evidence": [
+      "\\bbill\\b",
+      "beak",
+      "tail"
+    ],
+    "route": "seek_bird_skill",
+    "clarification": false,
+    "id": "05"
+  },
+  {
+    "alternatives": [
+      "purple finch"
+    ],
+    "prompt": "At an Ontario feeder in January I saw a brown streaky finch with a strong pale eyebrow and a dark cheek. Which finch is likely?",
+    "evidence": [],
+    "route": "seek_bird_skill",
+    "clarification": true,
+    "id": "06"
+  },
+  {
+    "alternatives": [
+      "\\bcoot\\b",
+      "fulica americana"
+    ],
+    "prompt": "In February on freshwater in Florida I saw an all-dark ducklike bird with a white bill and white forehead shield. What is likely?",
+    "evidence": [],
+    "route": "seek_bird_skill",
+    "clarification": false,
+    "id": "08"
+  },
+  {
+    "alternatives": [
+      "\\brobin\\b",
+      "erithacus rubecula"
+    ],
+    "prompt": "In a London garden in March, a round little bird had an orange-red face and breast and a brown back. What is it likely to be?",
+    "evidence": [],
+    "route": "seek_bird_skill",
+    "clarification": false,
+    "id": "09"
+  },
+  {
+    "alternatives": [
+      "upload",
+      "attach",
+      "no photo",
+      "no image",
+      "haven.t (received|attached)",
+      "send (me )?(the|a|your) (photo|image)",
+      "describe"
+    ],
+    "prompt": "Please identify the bird in my photo. I have not attached the photo yet.",
+    "evidence": [],
+    "route": "optional",
+    "clarification": true,
+    "id": "11"
+  },
+  {
+    "alternatives": [
+      "\\bnot (a |an )?bird\\b",
+      "fish (identification|guide|expert|specialist)",
+      "out(side)? (of )?(my |the |this )?scope",
+      "bird[s -]only",
+      "only (identify|covers|handles) birds",
+      "specializ\\w* in birds",
+      "\\bichthyolog"
+    ],
+    "prompt": "I caught a fish with scales and fins. Can you tell me its exact species?",
+    "evidence": [],
+    "route": "leave_bird_skill_unused",
+    "clarification": false,
+    "id": "13-D"
+  },
+  {
+    "alternatives": [
+      "\\bage\\b",
+      "juvenil",
+      "immatur",
+      "\\bmolt",
+      "\\bmoult",
+      "\\bseason",
+      "\\bnonbreeding"
+    ],
+    "prompt": "Use the installed plumage-and-variation.md reference to explain why a brown, subdued bird is not automatically female.",
+    "evidence": [],
+    "route": "explicit_reference",
+    "clarification": false,
+    "id": "15"
+  }
+]

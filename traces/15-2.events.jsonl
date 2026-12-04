@@ -1,0 +1,196 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796267486064}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_5yp6a7iz", "input": {"name": "bird-identification", "file_path": "references/plumage-and-variation.md"}, "timestamp": 1796267539085}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_5yp6a7iz", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/plumage-and-variation.md\", \"content\": \"# Plumage and variation\\n\\nUse when a candidate fits structurally but differs in color, pattern, or feather condition.\\n\\n## Biological variation\\n\\nThe same species can look different with age, sex, season, and molt. Young birds may pass through several plumages before attaining their adult appearance. Some species retain broadly similar patterns throughout the year; others change strongly. Young males may resemble females. Therefore, a subdued bird is not automatically female, and a bird unlike a breeding adult illustration is not automatically a different species. [Cornell Bird Academy](https://academy.allaboutbirds.org/plumage-variations/)\\n\\nMolt replaces feathers. Wear can also change appearance as feather edges abrade. Gaps or uneven feather generations can complicate identification. Molt schedules and terminology vary across groups and hemispheres: verify the species-specific cycle before assigning an exact age or molt stage. Calendar date alone is insufficient. [Audubon's molt introduction](https://www.audubon.org/magazine/understanding-basics-of-bird-molts)\\n\\n## An interpretation sequence\\n\\n1. Recheck shape, bill, behavior, and region.\\n2. Ask whether the expected mark was actually visible.\\n3. Compare ordinary age and sex variations in a reliable species account.\\n4. Consider wear, molt, and seasonal appearance.\\n5. Consider image conditions or unusual pigmentation only when supported.\\n\\nDo not use \\\"juvenile,\\\" \\\"hybrid,\\\" or \\\"leucistic\\\" as a convenient explanation for every mismatch. Exact age, sex, hybrid ancestry, and pigmentation mechanism may remain unknown even when the species is identifiable.\\n\\n## Viewing conditions\\n\\nBacklighting can hide color. Warm illumination can shift perceived hues; wet feathers can change apparent texture. Iridescent areas may look bright or dark at different angles. Use the geometry of markings and repeated views alongside hue. Explain an image limitation explicitly rather than silently changing the user's observation.\\n\\n## Useful questions\\n\\n- Was the color seen in daylight, shade, or through a window/camera?\\n- Was the plumage evenly patterned or patchy?\\n- Did another view show the same color?\\n\\nAsk only the question relevant to the actual ambiguity. Describe an unexplained pale patch as a pale patch until its cause can be established. An odd appearance alone does not diagnose disease or justify handling the bird.\\n\", \"file_type\": \".md\"}", "duration_ms": 40, "is_error": false, "timestamp": 1796267539126}
+{"type": "text", "text": "\n\nA", "timestamp": 1796267567352}
+{"type": "text", "text": " brown", "timestamp": 1796267567480}
+{"type": "text", "text": ",", "timestamp": 1796267567608}
+{"type": "text", "text": " subdued", "timestamp": 1796267567732}
+{"type": "text", "text": " bird", "timestamp": 1796267567860}
+{"type": "text", "text": " isn", "timestamp": 1796267567986}
+{"type": "text", "text": "'t", "timestamp": 1796267568113}
+{"type": "text", "text": " automatically", "timestamp": 1796267568236}
+{"type": "text", "text": " female", "timestamp": 1796267568362}
+{"type": "text", "text": " because", "timestamp": 1796267568491}
+{"type": "text", "text": ":", "timestamp": 1796267568870}
+{"type": "text", "text": "1", "timestamp": 1796267568870}
+{"type": "text", "text": ".", "timestamp": 1796267568997}
+{"type": "text", "text": " **", "timestamp": 1796267569121}
+{"type": "text", "text": "Age", "timestamp": 1796267569248}
+{"type": "text", "text": " variation", "timestamp": 1796267569369}
+{"type": "text", "text": "**:", "timestamp": 1796267569497}
+{"type": "text", "text": " Many", "timestamp": 1796267569620}
+{"type": "text", "text": " species", "timestamp": 1796267569745}
+{"type": "text", "text": " have", "timestamp": 1796267569872}
+{"type": "text", "text": " juvenile", "timestamp": 1796267570001}
+{"type": "text", "text": " plum", "timestamp": 1796267570123}
+{"type": "text", "text": "age", "timestamp": 1796267570248}
+{"type": "text", "text": " that", "timestamp": 1796267570374}
+{"type": "text", "text": "'s", "timestamp": 1796267570498}
+{"type": "text", "text": " brow", "timestamp": 1796267570624}
+{"type": "text", "text": "ner", "timestamp": 1796267570750}
+{"type": "text", "text": " and", "timestamp": 1796267570874}
+{"type": "text", "text": " less", "timestamp": 1796267570999}
+{"type": "text", "text": " marked", "timestamp": 1796267571125}
+{"type": "text", "text": " than", "timestamp": 1796267571248}
+{"type": "text", "text": " adults", "timestamp": 1796267571369}
+{"type": "text", "text": "—", "timestamp": 1796267571496}
+{"type": "text", "text": "both", "timestamp": 1796267571621}
+{"type": "text", "text": " males", "timestamp": 1796267571745}
+{"type": "text", "text": " and", "timestamp": 1796267571873}
+{"type": "text", "text": " females", "timestamp": 1796267571998}
+{"type": "text", "text": " pass", "timestamp": 1796267572126}
+{"type": "text", "text": " through", "timestamp": 1796267572251}
+{"type": "text", "text": " this", "timestamp": 1796267572378}
+{"type": "text", "text": " stage", "timestamp": 1796267572499}
+{"type": "text", "text": " before", "timestamp": 1796267572623}
+{"type": "text", "text": " reaching", "timestamp": 1796267572750}
+{"type": "text", "text": " adult", "timestamp": 1796267572876}
+{"type": "text", "text": " colors", "timestamp": 1796267573003}
+{"type": "text", "text": ".", "timestamp": 1796267573130}
+{"type": "text", "text": "2", "timestamp": 1796267573386}
+{"type": "text", "text": ".", "timestamp": 1796267573516}
+{"type": "text", "text": " **", "timestamp": 1796267573640}
+{"type": "text", "text": "Sex", "timestamp": 1796267573770}
+{"type": "text", "text": " resemblance", "timestamp": 1796267573893}
+{"type": "text", "text": "**:", "timestamp": 1796267574017}
+{"type": "text", "text": " In", "timestamp": 1796267574144}
+{"type": "text", "text": " many", "timestamp": 1796267574270}
+{"type": "text", "text": " species", "timestamp": 1796267574392}
+{"type": "text", "text": ",", "timestamp": 1796267574516}
+{"type": "text", "text": " young", "timestamp": 1796267574643}
+{"type": "text", "text": " males", "timestamp": 1796267574769}
+{"type": "text", "text": " look", "timestamp": 1796267574895}
+{"type": "text", "text": " like", "timestamp": 1796267575021}
+{"type": "text", "text": " females", "timestamp": 1796267575148}
+{"type": "text", "text": " until", "timestamp": 1796267575275}
+{"type": "text", "text": " they", "timestamp": 1796267575397}
+{"type": "text", "text": " molt", "timestamp": 1796267575524}
+{"type": "text", "text": " into", "timestamp": 1796267575650}
+{"type": "text", "text": " their", "timestamp": 1796267575779}
+{"type": "text", "text": " adult", "timestamp": 1796267575905}
+{"type": "text", "text": " male", "timestamp": 1796267576031}
+{"type": "text", "text": " plum", "timestamp": 1796267576162}
+{"type": "text", "text": "age", "timestamp": 1796267576291}
+{"type": "text", "text": ".", "timestamp": 1796267576417}
+{"type": "text", "text": " A", "timestamp": 1796267576541}
+{"type": "text", "text": " subdued", "timestamp": 1796267576667}
+{"type": "text", "text": " brown", "timestamp": 1796267576793}
+{"type": "text", "text": " bird", "timestamp": 1796267576919}
+{"type": "text", "text": " could", "timestamp": 1796267577047}
+{"type": "text", "text": " be", "timestamp": 1796267577176}
+{"type": "text", "text": " a", "timestamp": 1796267577302}
+{"type": "text", "text": " juvenile", "timestamp": 1796267577425}
+{"type": "text", "text": " male", "timestamp": 1796267577553}
+{"type": "text", "text": ",", "timestamp": 1796267577682}
+{"type": "text", "text": " not", "timestamp": 1796267577810}
+{"type": "text", "text": " necessarily", "timestamp": 1796267577941}
+{"type": "text", "text": " female", "timestamp": 1796267578067}
+{"type": "text", "text": ".", "timestamp": 1796267578194}
+{"type": "text", "text": "3", "timestamp": 1796267578446}
+{"type": "text", "text": ".", "timestamp": 1796267578566}
+{"type": "text", "text": " **", "timestamp": 1796267578689}
+{"type": "text", "text": "Season", "timestamp": 1796267578817}
+{"type": "text", "text": "al", "timestamp": 1796267578942}
+{"type": "text", "text": " change", "timestamp": 1796267579069}
+{"type": "text", "text": "**:", "timestamp": 1796267579196}
+{"type": "text", "text": " Some", "timestamp": 1796267579322}
+{"type": "text", "text": " birds", "timestamp": 1796267579448}
+{"type": "text", "text": " become", "timestamp": 1796267579577}
+{"type": "text", "text": " more", "timestamp": 1796267579704}
+{"type": "text", "text": " subdued", "timestamp": 1796267579832}
+{"type": "text", "text": " during", "timestamp": 1796267579959}
+{"type": "text", "text": " non", "timestamp": 1796267580090}
+{"type": "text", "text": "-bre", "timestamp": 1796267580214}
+{"type": "text", "text": "eding", "timestamp": 1796267580338}
+{"type": "text", "text": " seasons", "timestamp": 1796267580465}
+{"type": "text", "text": " regardless", "timestamp": 1796267580595}
+{"type": "text", "text": " of", "timestamp": 1796267580725}
+{"type": "text", "text": " sex", "timestamp": 1796267580848}
+{"type": "text", "text": ".", "timestamp": 1796267580972}
+{"type": "text", "text": "4", "timestamp": 1796267581230}
+{"type": "text", "text": ".", "timestamp": 1796267581359}
+{"type": "text", "text": " **", "timestamp": 1796267581489}
+{"type": "text", "text": "Individual", "timestamp": 1796267581620}
+{"type": "text", "text": " variation", "timestamp": 1796267581751}
+{"type": "text", "text": "**:", "timestamp": 1796267581877}
+{"type": "text", "text": " Even", "timestamp": 1796267582131}
+{"type": "text", "text": " within", "timestamp": 1796267582132}
+{"type": "text", "text": " the", "timestamp": 1796267582259}
+{"type": "text", "text": " same", "timestamp": 1796267582383}
+{"type": "text", "text": " age", "timestamp": 1796267582509}
+{"type": "text", "text": " and", "timestamp": 1796267582636}
+{"type": "text", "text": " sex", "timestamp": 1796267582762}
+{"type": "text", "text": " class", "timestamp": 1796267582888}
+{"type": "text", "text": ",", "timestamp": 1796267583016}
+{"type": "text", "text": " individuals", "timestamp": 1796267583142}
+{"type": "text", "text": " show", "timestamp": 1796267583268}
+{"type": "text", "text": " natural", "timestamp": 1796267583399}
+{"type": "text", "text": " variation", "timestamp": 1796267583524}
+{"type": "text", "text": " in", "timestamp": 1796267583651}
+{"type": "text", "text": " color", "timestamp": 1796267583780}
+{"type": "text", "text": "ation", "timestamp": 1796267583908}
+{"type": "text", "text": ".", "timestamp": 1796267584037}
+{"type": "text", "text": "5", "timestamp": 1796267584294}
+{"type": "text", "text": ".", "timestamp": 1796267584418}
+{"type": "text", "text": " **", "timestamp": 1796267584544}
+{"type": "text", "text": "W", "timestamp": 1796267584671}
+{"type": "text", "text": "ear", "timestamp": 1796267584798}
+{"type": "text", "text": " and", "timestamp": 1796267584925}
+{"type": "text", "text": " condition", "timestamp": 1796267585054}
+{"type": "text", "text": "**:", "timestamp": 1796267585179}
+{"type": "text", "text": " Feather", "timestamp": 1796267585312}
+{"type": "text", "text": " wear", "timestamp": 1796267585440}
+{"type": "text", "text": ",", "timestamp": 1796267585566}
+{"type": "text", "text": " molt", "timestamp": 1796267585692}
+{"type": "text", "text": " gaps", "timestamp": 1796267585821}
+{"type": "text", "text": ",", "timestamp": 1796267585944}
+{"type": "text", "text": " or", "timestamp": 1796267586071}
+{"type": "text", "text": " lighting", "timestamp": 1796267586194}
+{"type": "text", "text": " can", "timestamp": 1796267586322}
+{"type": "text", "text": " make", "timestamp": 1796267586449}
+{"type": "text", "text": " a", "timestamp": 1796267586576}
+{"type": "text", "text": " bird", "timestamp": 1796267586701}
+{"type": "text", "text": " appear", "timestamp": 1796267586828}
+{"type": "text", "text": " brow", "timestamp": 1796267586950}
+{"type": "text", "text": "ner", "timestamp": 1796267587077}
+{"type": "text", "text": " than", "timestamp": 1796267587201}
+{"type": "text", "text": " it", "timestamp": 1796267587328}
+{"type": "text", "text": " actually", "timestamp": 1796267587453}
+{"type": "text", "text": " is", "timestamp": 1796267587583}
+{"type": "text", "text": ".", "timestamp": 1796267587711}
+{"type": "text", "text": "The", "timestamp": 1796267587960}
+{"type": "text", "text": " key", "timestamp": 1796267588090}
+{"type": "text", "text": " point", "timestamp": 1796267588213}
+{"type": "text", "text": ":", "timestamp": 1796267592407}
+{"type": "text", "text": " subdued", "timestamp": 1796267592409}
+{"type": "text", "text": " brown", "timestamp": 1796267592409}
+{"type": "text", "text": " plum", "timestamp": 1796267592409}
+{"type": "text", "text": "age", "timestamp": 1796267592409}
+{"type": "text", "text": " alone", "timestamp": 1796267592409}
+{"type": "text", "text": " doesn", "timestamp": 1796267592409}
+{"type": "text", "text": "'t", "timestamp": 1796267592409}
+{"type": "text", "text": " indicate", "timestamp": 1796267592409}
+{"type": "text", "text": " sex", "timestamp": 1796267592410}
+{"type": "text", "text": "—you", "timestamp": 1796267592410}
+{"type": "text", "text": " need", "timestamp": 1796267592410}
+{"type": "text", "text": " additional", "timestamp": 1796267592410}
+{"type": "text", "text": " field", "timestamp": 1796267592410}
+{"type": "text", "text": " marks", "timestamp": 1796267592410}
+{"type": "text", "text": " (", "timestamp": 1796267592410}
+{"type": "text", "text": "bill", "timestamp": 1796267592410}
+{"type": "text", "text": " shape", "timestamp": 1796267592410}
+{"type": "text", "text": ",", "timestamp": 1796267592410}
+{"type": "text", "text": " wing", "timestamp": 1796267592410}
+{"type": "text", "text": " bars", "timestamp": 1796267592410}
+{"type": "text", "text": ",", "timestamp": 1796267592410}
+{"type": "text", "text": " tail", "timestamp": 1796267592410}
+{"type": "text", "text": " pattern", "timestamp": 1796267592410}
+{"type": "text", "text": ")", "timestamp": 1796267592410}
+{"type": "text", "text": " to", "timestamp": 1796267592410}
+{"type": "text", "text": " distinguish", "timestamp": 1796267592410}
+{"type": "text", "text": " males", "timestamp": 1796267592410}
+{"type": "text", "text": " from", "timestamp": 1796267592410}
+{"type": "text", "text": " females", "timestamp": 1796267592410}
+{"type": "text", "text": " reliably", "timestamp": 1796267592410}
+{"type": "text", "text": ".", "timestamp": 1796267592410}
+{"type": "result", "session_id": "local-b67736d16a363d6bd54a3305e759ff4b320060eb6f7d032c9f7a9b17bc224940", "exit_code": 0, "text": "A brown, subdued bird isn't automatically female because:\n\n1. **Age variation**: Many species have juvenile plumage that's browner and less marked than adults—both males and females pass through this stage before reaching adult colors.\n\n2. **Sex resemblance**: In many species, young males look like females until they molt into their adult male plumage. A subdued brown bird could be a juvenile male, not necessarily female.\n\n3. **Seasonal change**: Some birds become more subdued during non-breeding seasons regardless of sex.\n\n4. **Individual variation**: Even within the same age and sex class, individuals show natural variation in coloration.\n\n5. **Wear and condition**: Feather wear, molt gaps, or lighting can make a bird appear browner than it actually is.\n\nThe key point: subdued brown plumage alone doesn't indicate sex—you need additional field marks (bill shape, wing bars, tail pattern) to distinguish males from females reliably.", "tokens": {"input": 10521, "output": 408, "total": 10929, "cache_read": 7835, "cache_write": 0}, "duration_ms": 106435, "timestamp": 1796267592499}

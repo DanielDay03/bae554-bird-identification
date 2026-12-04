@@ -1,0 +1,115 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796274643201}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_25c0vnjn", "input": {"name": "bird-identification", "file_path": "references/index.md"}, "timestamp": 1796274729496}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_25c0vnjn", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/index.md\", \"content\": \"# Bird reference library\\n\\nPurpose: improve identification, evidence gathering, and explanations of bird biology. These are original working notes with linked sources, not a complete world species encyclopedia. They do not replace a regional field guide, recordings, or current occurrence records. Adding files supplies reference material; it does not train the underlying model.\\n\\nRead only the files relevant to the question. Paths below are relative to this directory.\\n\\n| Question or difficulty | Read |\\n|---|---|\\n| Incomplete description; conflicting evidence; choosing a follow-up | [Identification reasoning](identification-reasoning.md) |\\n| Unfamiliar body-part names; locating markings; wing and tail structure | [Anatomy and field marks](anatomy-and-field-marks.md) |\\n| Juveniles, seasonal changes, molt, unusual coloration | [Plumage and variation](plumage-and-variation.md) |\\n| Songs, calls, recordings, app suggestions | [Vocalizations](vocalizations.md) |\\n| Range, migration, habitat, local likelihood | [Geography and season](geography-and-season.md) |\\n| Deciding which group to investigate | [Group investigation guide](group-investigation.md) |\\n| Similar North American feeder birds and corvids | [Worked lookalikes](worked-lookalikes.md) |\\n| Explaining behavior, migration, or changing scientific names | [Biology and taxonomy](biology-and-taxonomy.md) |\\n| Finding and checking further evidence | [Source directory](sources.md) |\\n\\n## Using the library in Hermes\\n\\nLoad a reference through the available skill-reference reader, or read its local file when necessary. Read the source page itself before claiming a new species-specific detail was verified online. The notes' source links document their basis; their presence is not evidence that the current assistant has browsed them.\\n\\n## Coverage and maintenance\\n\\nGeneral methods apply worldwide. The worked species comparisons are North American examples, not a default candidate list. For other regions, construct a local shortlist first. Reference notes assembled 2026-12-02. Check live sources for taxonomy, local records, conservation status, and changing distributions. Preserve a distinction between a known species trait, an observed feature of this bird, and an inference.\\n\", \"file_type\": \".md\"}", "duration_ms": 59, "is_error": false, "timestamp": 1796274729555}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_uzszh04t", "input": {"file_path": "references/worked-lookalikes.md", "name": "bird-identification"}, "timestamp": 1796274765349}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_uzszh04t", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/worked-lookalikes.md\", \"content\": \"# Worked lookalikes: North American examples\\n\\nThese examples demonstrate multi-feature comparison. They are not a universal shortlist. Check regional occurrence, variation, and other species before applying a pairwise comparison.\\n\\n## Downy and Hairy Woodpeckers\\n\\nBoth have similar black-and-white patterns. Compare bill proportions in a clear side view: Downy has a much shorter, finer bill relative to the head; Hairy's is longer and stronger. Downy's white outer tail feathers typically have dark markings, whereas Hairy's are generally unmarked. Overall size helps when a reliable comparison is available. Tail markings can be obscured, and a bill directed toward the camera looks shortened.\\n\\nBest next evidence: a side-on view including the bill and outer tail feathers. Do not choose from a red head patch alone.\\n\\nSource: [Audubon's direct comparison](https://www.audubon.org/magazine/how-tell-hairy-woodpecker-downy-woodpecker).\\n\\n## House, Purple, and Cassin's Finches\\n\\nCompare distribution of color and face pattern, not whether a male looks red or purple. Male House Finches commonly combine concentrated head/chest color with conspicuous brown flank streaks; male Purple Finches have more extensive rosy coloration. Male Cassin's Finches have a contrasting brighter crown. Female House Finches have relatively plain faces, while female Purple Finches have more pronounced pale facial stripes. Cassin's must also be considered where regionally appropriate. Shape, bill profile, and geographic variation matter; a red wash alone is insufficient.\\n\\nBest next evidence: face, side/flank, back, bill profile, and sighting location. If a brown finch cannot be sexed, describe it as female-like rather than automatically female.\\n\\nSource: [Cornell Project FeederWatch's three-species comparison](https://feederwatch.org/learn/tricky-bird-ids/cassins-finch-house-finch-and-purple-finch/).\\n\\n## American Crow and Common Raven\\n\\nCommon Raven generally has a heavier bill, more prominent throat feathers, and a wedge-shaped tail in flight, compared with American Crow. Voice and dependable size comparisons add evidence. A partially spread tail or distant silhouette may hide the difference. Other crow and raven species occur in North America and elsewhere; identifying \\\"crow versus raven\\\" does not always establish a species.\\n\\nBest next evidence: spread tail in flight, a clear bill profile, original call recording, and region.\\n\\nSource: [National Park Service: Common Raven](https://www.nps.gov/articles/000/common-raven.htm).\\n\\n## Extending the examples\\n\\nFor a new regional pair, record: local overlap; shared features; two useful differences; age/sex/season limitations; the best next observation; and a checked source. Avoid creating a rigid key from a single photograph. Keep unsourced examples provisional until verified.\\n\", \"file_type\": \".md\"}", "duration_ms": 40, "is_error": false, "timestamp": 1796274765390}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_fsdqbh2t", "input": {"file_path": "references/geography-and-season.md", "name": "bird-identification"}, "timestamp": 1796274801756}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_fsdqbh2t", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/geography-and-season.md\", \"content\": \"# Geography, season, and habitat\\n\\nUse for regional candidate selection, migrants, and apparent rarities.\\n\\n## Minimum useful context\\n\\nAsk for country and region, sighting date or season, and a broad habitat description. Add elevation, coastal versus inland setting, or water type when those would separate candidates. Exact private coordinates are normally unnecessary.\\n\\nDo not infer location from language or computer settings. Do not infer the sighting date from today's date. \\\"Spring\\\" needs a hemisphere or location; tropical movement may follow different seasonal patterns.\\n\\n## Interpret occurrence evidence carefully\\n\\nA range map describes distribution at a scale and period; it does not prove presence at a particular garden. A checklist documents an observation; it is not automatically an independently verified record. A hotspot list can contain historical and seasonal visitors that are implausible on the sighting date.\\n\\neBird bar charts summarize the proportion of complete checklists reporting a species in the selected area and period. This is reporting frequency, not the probability that a photographed bird belongs to that species, and not a count of all birds present. Specify the region and date range used. An empty chart cell means no reports in that selection, not proof that occurrence is impossible. [eBird chart documentation](https://support.ebird.org/en/support/solutions/articles/48001255130-ebird-bar-charts-and-graphs)\\n\\n## Habitat as evidence\\n\\nSeparate landscape, microhabitat, and activity: \\\"urban park / reed edge / picking insects from stems\\\" is more informative than \\\"in town.\\\" A feeder, garden, or migration stop can attract birds from several surrounding habitats. Habitat should adjust the shortlist rather than override a well-observed diagnostic feature.\\n\\n## Movement\\n\\nMigration is seasonal movement between areas whose conditions differ through the year. Species and populations differ in whether and how far they move; movement is not simply escape from cold weather. Local residents, passage migrants, and nonbreeding visitors can share a site at different times. [Cornell migration overview](https://www.allaboutbirds.org/news/the-basics-how-why-and-where-of-bird-migration/?sfnsn=mo)\\n\\nFor an out-of-range candidate, recheck identification and seek dated regional records from a reputable reporting system or records committee. Distinguish \\\"within its published range,\\\" \\\"reported locally,\\\" and \\\"confirmed at this site.\\\" Record the source and retrieval date for any claim about a recent local record.\\n\", \"file_type\": \".md\"}", "duration_ms": 42, "is_error": false, "timestamp": 1796274801798}
+{"type": "text", "text": "\n\nNo", "timestamp": 1796274844799}
+{"type": "text", "text": ",", "timestamp": 1796274844949}
+{"type": "text", "text": " the", "timestamp": 1796274845088}
+{"type": "text", "text": " description", "timestamp": 1796274845231}
+{"type": "text", "text": " doesn", "timestamp": 1796274845374}
+{"type": "text", "text": "'t", "timestamp": 1796274845518}
+{"type": "text", "text": " match", "timestamp": 1796274845659}
+{"type": "text", "text": " an", "timestamp": 1796274845800}
+{"type": "text", "text": " American", "timestamp": 1796274845944}
+{"type": "text", "text": " Gold", "timestamp": 1796274846087}
+{"type": "text", "text": "fin", "timestamp": 1796274846228}
+{"type": "text", "text": "ch", "timestamp": 1796274846369}
+{"type": "text", "text": ".", "timestamp": 1796274846512}
+{"type": "text", "text": " A", "timestamp": 1796274846656}
+{"type": "text", "text": "FG", "timestamp": 1796274846801}
+{"type": "text", "text": "s", "timestamp": 1796274846940}
+{"type": "text", "text": " have", "timestamp": 1796274847081}
+{"type": "text", "text": " thin", "timestamp": 1796274847223}
+{"type": "text", "text": " con", "timestamp": 1796274847363}
+{"type": "text", "text": "ical", "timestamp": 1796274847509}
+{"type": "text", "text": " bills", "timestamp": 1796274847648}
+{"type": "text", "text": " and", "timestamp": 1796274847789}
+{"type": "text", "text": " are", "timestamp": 1796274847931}
+{"type": "text", "text": " only", "timestamp": 1796274848073}
+{"type": "text", "text": " 2", "timestamp": 1796274848356}
+{"type": "text", "text": ".", "timestamp": 1796274848498}
+{"type": "text", "text": "5", "timestamp": 1796274848640}
+{"type": "text", "text": "–", "timestamp": 1796274848784}
+{"type": "text", "text": "3", "timestamp": 1796274848924}
+{"type": "text", "text": " inches", "timestamp": 1796274849062}
+{"type": "text", "text": " long", "timestamp": 1796274849203}
+{"type": "text", "text": " (", "timestamp": 1796274849342}
+{"type": "text", "text": "small", "timestamp": 1796274849486}
+{"type": "text", "text": "er", "timestamp": 1796274849630}
+{"type": "text", "text": " than", "timestamp": 1796274849768}
+{"type": "text", "text": " a", "timestamp": 1796274849906}
+{"type": "text", "text": " sp", "timestamp": 1796274850053}
+{"type": "text", "text": "arrow", "timestamp": 1796274850202}
+{"type": "text", "text": ").", "timestamp": 1796274850343}
+{"type": "text", "text": " A", "timestamp": 1796274850488}
+{"type": "text", "text": " yellow", "timestamp": 1796274850633}
+{"type": "text", "text": " body", "timestamp": 1796274850776}
+{"type": "text", "text": " with", "timestamp": 1796274850916}
+{"type": "text", "text": " black", "timestamp": 1796274851060}
+{"type": "text", "text": " wings", "timestamp": 1796274851205}
+{"type": "text", "text": " and", "timestamp": 1796274851348}
+{"type": "text", "text": " a", "timestamp": 1796274851488}
+{"type": "text", "text": " thick", "timestamp": 1796274851633}
+{"type": "text", "text": " bill", "timestamp": 1796274851775}
+{"type": "text", "text": " that", "timestamp": 1796274851918}
+{"type": "text", "text": "'s", "timestamp": 1796274852062}
+{"type": "text", "text": " larger", "timestamp": 1796274852210}
+{"type": "text", "text": " suggests", "timestamp": 1796274852369}
+{"type": "text", "text": " another", "timestamp": 1796274852509}
+{"type": "text", "text": " species", "timestamp": 1796274852652}
+{"type": "text", "text": ".", "timestamp": 1796274852794}
+{"type": "text", "text": "**", "timestamp": 1796274853106}
+{"type": "text", "text": "Two", "timestamp": 1796274853247}
+{"type": "text", "text": " focused", "timestamp": 1796274853391}
+{"type": "text", "text": " questions", "timestamp": 1796274853528}
+{"type": "text", "text": ":**", "timestamp": 1796274853954}
+{"type": "text", "text": "1", "timestamp": 1796274853954}
+{"type": "text", "text": ".", "timestamp": 1796274854099}
+{"type": "text", "text": " What", "timestamp": 1796274854238}
+{"type": "text", "text": " specific", "timestamp": 1796274854380}
+{"type": "text", "text": " region", "timestamp": 1796274854526}
+{"type": "text", "text": " in", "timestamp": 1796274854674}
+{"type": "text", "text": " Pennsylvania", "timestamp": 1796274854821}
+{"type": "text", "text": "?", "timestamp": 1796274854969}
+{"type": "text", "text": " (", "timestamp": 1796274855111}
+{"type": "text", "text": "e", "timestamp": 1796274855395}
+{"type": "text", "text": ".g", "timestamp": 1796274855395}
+{"type": "text", "text": ".,", "timestamp": 1796274855533}
+{"type": "text", "text": " near", "timestamp": 1796274855669}
+{"type": "text", "text": " Philadelphia", "timestamp": 1796274855814}
+{"type": "text", "text": ",", "timestamp": 1796274855956}
+{"type": "text", "text": " Pittsburgh", "timestamp": 1796274856098}
+{"type": "text", "text": ",", "timestamp": 1796274856241}
+{"type": "text", "text": " rural", "timestamp": 1796274856385}
+{"type": "text", "text": "/", "timestamp": 1796274856528}
+{"type": "text", "text": "urban", "timestamp": 1796274856667}
+{"type": "text", "text": "?)", "timestamp": 1796274856809}
+{"type": "text", "text": "2", "timestamp": 1796274857088}
+{"type": "text", "text": ".", "timestamp": 1796274857232}
+{"type": "text", "text": " Did", "timestamp": 1796274857371}
+{"type": "text", "text": " you", "timestamp": 1796274857518}
+{"type": "text", "text": " see", "timestamp": 1796274857658}
+{"type": "text", "text": " the", "timestamp": 1796274857804}
+{"type": "text", "text": " wing", "timestamp": 1796274857945}
+{"type": "text", "text": " pattern", "timestamp": 1796274858088}
+{"type": "text", "text": " up", "timestamp": 1796274858234}
+{"type": "text", "text": " close", "timestamp": 1796274858378}
+{"type": "text", "text": "—", "timestamp": 1796274858521}
+{"type": "text", "text": "brown", "timestamp": 1796274858666}
+{"type": "text", "text": " or", "timestamp": 1796274858810}
+{"type": "text", "text": " black", "timestamp": 1796274858951}
+{"type": "text", "text": " bars", "timestamp": 1796274859093}
+{"type": "text", "text": " on", "timestamp": 1796274859239}
+{"type": "text", "text": " the", "timestamp": 1796274859387}
+{"type": "text", "text": " wings", "timestamp": 1796274859527}
+{"type": "text", "text": "?", "timestamp": 1796274859670}
+{"type": "text", "text": " Any", "timestamp": 1796274859818}
+{"type": "text", "text": " crest", "timestamp": 1796274859961}
+{"type": "text", "text": " on", "timestamp": 1796274860104}
+{"type": "text", "text": " the", "timestamp": 1796274860249}
+{"type": "text", "text": " head", "timestamp": 1796274860400}
+{"type": "text", "text": "?", "timestamp": 1796274860539}
+{"type": "result", "session_id": "local-2a75401362dfe6f233ec1af17ade0d3d6529ef39d40df9f0a36bc7186f32d39e", "exit_code": 0, "text": "No, the description doesn't match an American Goldfinch. AFGs have thin conical bills and are only 2.5–3 inches long (smaller than a sparrow). A yellow body with black wings and a thick bill that's larger suggests another species.\n\n**Two focused questions:**\n1. What specific region in Pennsylvania? (e.g., near Philadelphia, Pittsburgh, rural/urban?)\n2. Did you see the wing pattern up close—brown or black bars on the wings? Any crest on the head?", "tokens": {"input": 24845, "output": 990, "total": 25835, "cache_read": 20653, "cache_write": 0}, "duration_ms": 217571, "timestamp": 1796274860773}

@@ -1,0 +1,13 @@
+model:
+  default: "qwen3.5:4b"
+  provider: bird-eval-local
+providers:
+  bird-eval-local:
+    api: "http://127.0.0.1:11434/v1"
+
+    default_model: "qwen3.5:4b"
+    extra_body:
+      temperature: 0.4
+memory:
+  memory_enabled: false
+  user_profile_enabled: false

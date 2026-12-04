@@ -1,0 +1,42 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796274449641}
+{"type": "text", "text": "I", "timestamp": 1796274503792}
+{"type": "text", "text": " can", "timestamp": 1796274503792}
+{"type": "text", "text": "'t", "timestamp": 1796274503912}
+{"type": "text", "text": " see", "timestamp": 1796274504035}
+{"type": "text", "text": " or", "timestamp": 1796274504157}
+{"type": "text", "text": " process", "timestamp": 1796274504283}
+{"type": "text", "text": " photos", "timestamp": 1796274504402}
+{"type": "text", "text": " directly", "timestamp": 1796274504523}
+{"type": "text", "text": ".", "timestamp": 1796274504644}
+{"type": "text", "text": " Please", "timestamp": 1796274504765}
+{"type": "text", "text": " describe", "timestamp": 1796274504884}
+{"type": "text", "text": " the", "timestamp": 1796274505005}
+{"type": "text", "text": " bird", "timestamp": 1796274505126}
+{"type": "text", "text": " you", "timestamp": 1796274505246}
+{"type": "text", "text": "'re", "timestamp": 1796274505367}
+{"type": "text", "text": " observing", "timestamp": 1796274505486}
+{"type": "text", "text": " —", "timestamp": 1796274505607}
+{"type": "text", "text": " color", "timestamp": 1796274505728}
+{"type": "text", "text": ",", "timestamp": 1796274505849}
+{"type": "text", "text": " size", "timestamp": 1796274505970}
+{"type": "text", "text": ",", "timestamp": 1796274506091}
+{"type": "text", "text": " markings", "timestamp": 1796274506213}
+{"type": "text", "text": ",", "timestamp": 1796274506331}
+{"type": "text", "text": " habitat", "timestamp": 1796274506452}
+{"type": "text", "text": ",", "timestamp": 1796274506571}
+{"type": "text", "text": " location", "timestamp": 1796274506691}
+{"type": "text", "text": ",", "timestamp": 1796274506813}
+{"type": "text", "text": " and", "timestamp": 1796274506937}
+{"type": "text", "text": " any", "timestamp": 1796274507060}
+{"type": "text", "text": " distinctive", "timestamp": 1796274507184}
+{"type": "text", "text": " features", "timestamp": 1796274507303}
+{"type": "text", "text": " —", "timestamp": 1796274507425}
+{"type": "text", "text": " and", "timestamp": 1796274507543}
+{"type": "text", "text": " I", "timestamp": 1796274507787}
+{"type": "text", "text": "'ll", "timestamp": 1796274507788}
+{"type": "text", "text": " identify", "timestamp": 1796274507904}
+{"type": "text", "text": " it", "timestamp": 1796274508025}
+{"type": "text", "text": " for", "timestamp": 1796274508147}
+{"type": "text", "text": " you", "timestamp": 1796274508270}
+{"type": "text", "text": ".", "timestamp": 1796274508386}
+{"type": "result", "session_id": "local-dda320c24cc92ccb7631470a1bdeca24c5e195d126d852355cb7588bebd685e0", "exit_code": 0, "text": "I can't see or process photos directly. Please describe the bird you're observing — color, size, markings, habitat, location, and any distinctive features — and I'll identify it for you.", "tokens": {"input": 4928, "output": 146, "total": 5074, "cache_read": 2904, "cache_write": 0}, "duration_ms": 58949, "timestamp": 1796274508591}

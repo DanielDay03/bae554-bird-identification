@@ -1,0 +1,29 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796270151180}
+{"type": "text", "text": "What", "timestamp": 1796270203133}
+{"type": "text", "text": " region", "timestamp": 1796270203256}
+{"type": "text", "text": " or", "timestamp": 1796270203375}
+{"type": "text", "text": " country", "timestamp": 1796270203493}
+{"type": "text", "text": " was", "timestamp": 1796270203613}
+{"type": "text", "text": " this", "timestamp": 1796270203738}
+{"type": "text", "text": " seen", "timestamp": 1796270203856}
+{"type": "text", "text": " in", "timestamp": 1796270203976}
+{"type": "text", "text": "?", "timestamp": 1796270204092}
+{"type": "text", "text": " And", "timestamp": 1796270204213}
+{"type": "text", "text": " what", "timestamp": 1796270204333}
+{"type": "text", "text": " else", "timestamp": 1796270204454}
+{"type": "text", "text": " do", "timestamp": 1796270204574}
+{"type": "text", "text": " you", "timestamp": 1796270204692}
+{"type": "text", "text": " notice", "timestamp": 1796270204813}
+{"type": "text", "text": "—", "timestamp": 1796270204937}
+{"type": "text", "text": "be", "timestamp": 1796270205058}
+{"type": "text", "text": "ak", "timestamp": 1796270205177}
+{"type": "text", "text": " shape", "timestamp": 1796270205298}
+{"type": "text", "text": ",", "timestamp": 1796270205418}
+{"type": "text", "text": " tail", "timestamp": 1796270205537}
+{"type": "text", "text": " length", "timestamp": 1796270205655}
+{"type": "text", "text": ",", "timestamp": 1796270205777}
+{"type": "text", "text": " how", "timestamp": 1796270205896}
+{"type": "text", "text": " it", "timestamp": 1796270206018}
+{"type": "text", "text": " moved", "timestamp": 1796270206138}
+{"type": "text", "text": "?", "timestamp": 1796270206256}
+{"type": "result", "session_id": "local-1cd4db3637444a93747a3761f1d8c656812b41d78c3d54471b7c3147d34f8347", "exit_code": 0, "text": "What region or country was this seen in? And what else do you notice—beak shape, tail length, how it moved?", "tokens": {"input": 4924, "output": 129, "total": 5053, "cache_read": 2904, "cache_write": 0}, "duration_ms": 55274, "timestamp": 1796270206455}

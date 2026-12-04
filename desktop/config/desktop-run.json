@@ -1,0 +1,24 @@
+{
+  "surface": "Hermes Desktop",
+  "model": "qwen3.5:4b",
+  "provider": "Ollama on localhost",
+  "model_format": "GGUF",
+  "model_size": "4.2B",
+  "quantization": "Q4_K_M",
+  "installed_model_temperature_preset": 1.0,
+  "temperature_override_by_batch_plugin": null,
+  "per_request_temperature_logged": false,
+  "skill": {
+    "installed_name": "bird-identification",
+    "preloaded_by_plugin": false,
+    "auto_load_config_seen": false
+  },
+  "desktop_profile_toolsets_observed": ["hermes-cli", "web"],
+  "planned_cases": 10,
+  "planned_repeats": 3,
+  "limits_added_after_initial_trials": {
+    "minutes": 15,
+    "tool_calls": 8,
+    "unsupported_extractions": 3
+  }
+}

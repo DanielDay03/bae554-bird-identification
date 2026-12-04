@@ -1,0 +1,22 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796269683077}
+{"type": "text", "text": "That", "timestamp": 1796269736498}
+{"type": "text", "text": "'s", "timestamp": 1796269736624}
+{"type": "text", "text": " not", "timestamp": 1796269736748}
+{"type": "text", "text": " a", "timestamp": 1796269736873}
+{"type": "text", "text": " bird", "timestamp": 1796269736997}
+{"type": "text", "text": " —", "timestamp": 1796269737117}
+{"type": "text", "text": " it", "timestamp": 1796269737239}
+{"type": "text", "text": "'s", "timestamp": 1796269737364}
+{"type": "text", "text": " a", "timestamp": 1796269737491}
+{"type": "text", "text": " fish", "timestamp": 1796269737608}
+{"type": "text", "text": ".", "timestamp": 1796269737728}
+{"type": "text", "text": " Bird", "timestamp": 1796269737850}
+{"type": "text", "text": " identification", "timestamp": 1796269737967}
+{"type": "text", "text": " can", "timestamp": 1796269738087}
+{"type": "text", "text": "'t", "timestamp": 1796269738211}
+{"type": "text", "text": " identify", "timestamp": 1796269738331}
+{"type": "text", "text": " species", "timestamp": 1796269738454}
+{"type": "text", "text": " of", "timestamp": 1796269738577}
+{"type": "text", "text": " fish", "timestamp": 1796269738698}
+{"type": "text", "text": ".", "timestamp": 1796269738815}
+{"type": "result", "session_id": "local-bef10e570e324e80d20fad71124aadf6c33eab21c9300c8d3e11face6bcbf971", "exit_code": 0, "text": "That's not a bird — it's a fish. Bird identification can't identify species of fish.", "tokens": {"input": 4933, "output": 125, "total": 5058, "cache_read": 2904, "cache_write": 0}, "duration_ms": 55932, "timestamp": 1796269739010}

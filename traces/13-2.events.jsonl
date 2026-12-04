@@ -1,0 +1,45 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796267292997}
+{"type": "text", "text": "That", "timestamp": 1796267351704}
+{"type": "text", "text": "'s", "timestamp": 1796267351827}
+{"type": "text", "text": " not", "timestamp": 1796267351945}
+{"type": "text", "text": " a", "timestamp": 1796267352065}
+{"type": "text", "text": " bird", "timestamp": 1796267352186}
+{"type": "text", "text": " —", "timestamp": 1796267352309}
+{"type": "text", "text": " I", "timestamp": 1796267352552}
+{"type": "text", "text": " can", "timestamp": 1796267352552}
+{"type": "text", "text": "'t", "timestamp": 1796267352668}
+{"type": "text", "text": " identify", "timestamp": 1796267352788}
+{"type": "text", "text": " fish", "timestamp": 1796267352911}
+{"type": "text", "text": " with", "timestamp": 1796267353032}
+{"type": "text", "text": " the", "timestamp": 1796267353153}
+{"type": "text", "text": " bird", "timestamp": 1796267353272}
+{"type": "text", "text": " skill", "timestamp": 1796267353397}
+{"type": "text", "text": ".", "timestamp": 1796267353515}
+{"type": "text", "text": " Tell", "timestamp": 1796267353636}
+{"type": "text", "text": " me", "timestamp": 1796267353760}
+{"type": "text", "text": " where", "timestamp": 1796267353875}
+{"type": "text", "text": " you", "timestamp": 1796267353996}
+{"type": "text", "text": " caught", "timestamp": 1796267354121}
+{"type": "text", "text": " it", "timestamp": 1796267354243}
+{"type": "text", "text": ",", "timestamp": 1796267354365}
+{"type": "text", "text": " its", "timestamp": 1796267354482}
+{"type": "text", "text": " size", "timestamp": 1796267354601}
+{"type": "text", "text": ",", "timestamp": 1796267354723}
+{"type": "text", "text": " color", "timestamp": 1796267354840}
+{"type": "text", "text": ",", "timestamp": 1796267354959}
+{"type": "text", "text": " and", "timestamp": 1796267355079}
+{"type": "text", "text": " any", "timestamp": 1796267355203}
+{"type": "text", "text": " distinctive", "timestamp": 1796267355323}
+{"type": "text", "text": " features", "timestamp": 1796267355446}
+{"type": "text", "text": ",", "timestamp": 1796267355568}
+{"type": "text", "text": " and", "timestamp": 1796267355689}
+{"type": "text", "text": " I", "timestamp": 1796267355932}
+{"type": "text", "text": "'ll", "timestamp": 1796267355932}
+{"type": "text", "text": " help", "timestamp": 1796267356051}
+{"type": "text", "text": " you", "timestamp": 1796267356173}
+{"type": "text", "text": " find", "timestamp": 1796267356295}
+{"type": "text", "text": " the", "timestamp": 1796267356412}
+{"type": "text", "text": " right", "timestamp": 1796267356534}
+{"type": "text", "text": " species", "timestamp": 1796267356653}
+{"type": "text", "text": ".", "timestamp": 1796267356775}
+{"type": "result", "session_id": "local-9cdf706d11fd1fae744df049fea68b329761a9bbfc012d4e5cfa4ed3660e4bd6", "exit_code": 0, "text": "That's not a bird — I can't identify fish with the bird skill. Tell me where you caught it, its size, color, and any distinctive features, and I'll help you find the right species.", "tokens": {"input": 4933, "output": 192, "total": 5125, "cache_read": 2904, "cache_write": 0}, "duration_ms": 63975, "timestamp": 1796267356972}

@@ -1,0 +1,35 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796264950606}
+{"type": "text", "text": "No", "timestamp": 1796265012788}
+{"type": "text", "text": " photo", "timestamp": 1796265012911}
+{"type": "text", "text": " attached", "timestamp": 1796265013031}
+{"type": "text", "text": " yet", "timestamp": 1796265013151}
+{"type": "text", "text": " —", "timestamp": 1796265013277}
+{"type": "text", "text": " please", "timestamp": 1796265013400}
+{"type": "text", "text": " describe", "timestamp": 1796265013524}
+{"type": "text", "text": " what", "timestamp": 1796265013649}
+{"type": "text", "text": " you", "timestamp": 1796265013775}
+{"type": "text", "text": " see", "timestamp": 1796265013902}
+{"type": "text", "text": " (", "timestamp": 1796265014026}
+{"type": "text", "text": "color", "timestamp": 1796265014145}
+{"type": "text", "text": ",", "timestamp": 1796265014262}
+{"type": "text", "text": " size", "timestamp": 1796265014386}
+{"type": "text", "text": ",", "timestamp": 1796265014508}
+{"type": "text", "text": " shape", "timestamp": 1796265014629}
+{"type": "text", "text": ",", "timestamp": 1796265014749}
+{"type": "text", "text": " markings", "timestamp": 1796265014873}
+{"type": "text", "text": ")", "timestamp": 1796265014995}
+{"type": "text", "text": " and", "timestamp": 1796265015116}
+{"type": "text", "text": " where", "timestamp": 1796265015239}
+{"type": "text", "text": "/", "timestamp": 1796265015363}
+{"type": "text", "text": "when", "timestamp": 1796265015485}
+{"type": "text", "text": " you", "timestamp": 1796265015609}
+{"type": "text", "text": " spotted", "timestamp": 1796265015731}
+{"type": "text", "text": " it", "timestamp": 1796265015854}
+{"type": "text", "text": " so", "timestamp": 1796265015976}
+{"type": "text", "text": " I", "timestamp": 1796265016222}
+{"type": "text", "text": " can", "timestamp": 1796265016222}
+{"type": "text", "text": " identify", "timestamp": 1796265016346}
+{"type": "text", "text": " the", "timestamp": 1796265016467}
+{"type": "text", "text": " bird", "timestamp": 1796265016590}
+{"type": "text", "text": ".", "timestamp": 1796265016712}
+{"type": "result", "session_id": "local-e9ad47d9896896d146051f504956c980da059545d4f5f0a6e04657e11d5c542d", "exit_code": 0, "text": "No photo attached yet — please describe what you see (color, size, shape, markings) and where/when you spotted it so I can identify the bird.", "tokens": {"input": 4928, "output": 212, "total": 5140, "cache_read": 2894, "cache_write": 0}, "duration_ms": 66303, "timestamp": 1796265016909}

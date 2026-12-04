@@ -1,0 +1,38 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796274588396}
+{"type": "text", "text": "That", "timestamp": 1796274637682}
+{"type": "text", "text": "'s", "timestamp": 1796274637801}
+{"type": "text", "text": " not", "timestamp": 1796274637920}
+{"type": "text", "text": " a", "timestamp": 1796274638042}
+{"type": "text", "text": " bird", "timestamp": 1796274638162}
+{"type": "text", "text": " —", "timestamp": 1796274638282}
+{"type": "text", "text": " it", "timestamp": 1796274638400}
+{"type": "text", "text": "'s", "timestamp": 1796274638522}
+{"type": "text", "text": " a", "timestamp": 1796274638646}
+{"type": "text", "text": " fish", "timestamp": 1796274638766}
+{"type": "text", "text": ".", "timestamp": 1796274638889}
+{"type": "text", "text": " My", "timestamp": 1796274639011}
+{"type": "text", "text": " bird", "timestamp": 1796274639132}
+{"type": "text", "text": "-", "timestamp": 1796274639250}
+{"type": "text", "text": "identification", "timestamp": 1796274639369}
+{"type": "text", "text": " skill", "timestamp": 1796274639492}
+{"type": "text", "text": " identifies", "timestamp": 1796274639616}
+{"type": "text", "text": " birds", "timestamp": 1796274639740}
+{"type": "text", "text": " from", "timestamp": 1796274639858}
+{"type": "text", "text": " color", "timestamp": 1796274639979}
+{"type": "text", "text": ",", "timestamp": 1796274640100}
+{"type": "text", "text": " size", "timestamp": 1796274640220}
+{"type": "text", "text": ",", "timestamp": 1796274640338}
+{"type": "text", "text": " shape", "timestamp": 1796274640458}
+{"type": "text", "text": ",", "timestamp": 1796274640579}
+{"type": "text", "text": " habitat", "timestamp": 1796274640701}
+{"type": "text", "text": ",", "timestamp": 1796274640818}
+{"type": "text", "text": " etc", "timestamp": 1796274640934}
+{"type": "text", "text": ".,", "timestamp": 1796274641056}
+{"type": "text", "text": " but", "timestamp": 1796274641178}
+{"type": "text", "text": " can", "timestamp": 1796274641299}
+{"type": "text", "text": "'t", "timestamp": 1796274641420}
+{"type": "text", "text": " identify", "timestamp": 1796274641542}
+{"type": "text", "text": " fish", "timestamp": 1796274641665}
+{"type": "text", "text": " species", "timestamp": 1796274641785}
+{"type": "text", "text": ".", "timestamp": 1796274641905}
+{"type": "result", "session_id": "local-8d7fa3f1ac3032160d235c65c379a4b11b3acca95ba878cd3d7b80ef228f626a", "exit_code": 0, "text": "That's not a bird — it's a fish. My bird-identification skill identifies birds from color, size, shape, habitat, etc., but can't identify fish species.", "tokens": {"input": 4933, "output": 111, "total": 5044, "cache_read": 2904, "cache_write": 0}, "duration_ms": 53753, "timestamp": 1796274642149}

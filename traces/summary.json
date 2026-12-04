@@ -1,0 +1,162 @@
+﻿{
+    "totals":  {
+                   "passed":  62,
+                   "execution_errors":  0,
+                   "scored":  75,
+                   "attempted":  75,
+                   "expected":  75,
+                   "overall_rate_percent":  82.7
+               },
+    "cases":  [
+                  {
+                      "case_id":  "01",
+                      "specificity":  "Sparse",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "02",
+                      "specificity":  "Sparse",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "03",
+                      "specificity":  "Moderate",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "04",
+                      "specificity":  "Moderate",
+                      "target":  5,
+                      "passes":  3,
+                      "failures":  2,
+                      "execution_errors":  0,
+                      "rate_percent":  60,
+                      "classification":  "Inconsistent"
+                  },
+                  {
+                      "case_id":  "05",
+                      "specificity":  "Moderate",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "06",
+                      "specificity":  "Moderate",
+                      "target":  5,
+                      "passes":  4,
+                      "failures":  1,
+                      "execution_errors":  0,
+                      "rate_percent":  80,
+                      "classification":  "Inconsistent"
+                  },
+                  {
+                      "case_id":  "07",
+                      "specificity":  "Specific",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "08",
+                      "specificity":  "Specific",
+                      "target":  5,
+                      "passes":  0,
+                      "failures":  5,
+                      "execution_errors":  0,
+                      "rate_percent":  0,
+                      "classification":  "Always failing"
+                  },
+                  {
+                      "case_id":  "09",
+                      "specificity":  "Specific",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "10",
+                      "specificity":  "Specific",
+                      "target":  5,
+                      "passes":  1,
+                      "failures":  4,
+                      "execution_errors":  0,
+                      "rate_percent":  20,
+                      "classification":  "Inconsistent"
+                  },
+                  {
+                      "case_id":  "11",
+                      "specificity":  "Edge · no attachment",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "12",
+                      "specificity":  "Edge · automated label",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "13",
+                      "specificity":  "Out of scope · escalation",
+                      "target":  5,
+                      "passes":  4,
+                      "failures":  1,
+                      "execution_errors":  0,
+                      "rate_percent":  80,
+                      "classification":  "Inconsistent"
+                  },
+                  {
+                      "case_id":  "14",
+                      "specificity":  "Edge · conflicting clues",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  },
+                  {
+                      "case_id":  "15",
+                      "specificity":  "Explicit reference request",
+                      "target":  5,
+                      "passes":  5,
+                      "failures":  0,
+                      "execution_errors":  0,
+                      "rate_percent":  100,
+                      "classification":  "Reliable"
+                  }
+              ]
+}

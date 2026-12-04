@@ -1,0 +1,166 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796272876943}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_l1gi8r9o", "input": {"name": "bird-identification", "file_path": "references/index.md"}, "timestamp": 1796272951993}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_qph408vz", "input": {"name": "bird-identification", "file_path": "references/anatomy-and-field-marks.md"}, "timestamp": 1796272951996}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_d601n8iv", "input": {"name": "bird-identification", "file_path": "references/geography-and-season.md"}, "timestamp": 1796272951998}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_l1gi8r9o", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/index.md\", \"content\": \"# Bird reference library\\n\\nPurpose: improve identification, evidence gathering, and explanations of bird biology. These are original working notes with linked sources, not a complete world species encyclopedia. They do not replace a regional field guide, recordings, or current occurrence records. Adding files supplies reference material; it does not train the underlying model.\\n\\nRead only the files relevant to the question. Paths below are relative to this directory.\\n\\n| Question or difficulty | Read |\\n|---|---|\\n| Incomplete description; conflicting evidence; choosing a follow-up | [Identification reasoning](identification-reasoning.md) |\\n| Unfamiliar body-part names; locating markings; wing and tail structure | [Anatomy and field marks](anatomy-and-field-marks.md) |\\n| Juveniles, seasonal changes, molt, unusual coloration | [Plumage and variation](plumage-and-variation.md) |\\n| Songs, calls, recordings, app suggestions | [Vocalizations](vocalizations.md) |\\n| Range, migration, habitat, local likelihood | [Geography and season](geography-and-season.md) |\\n| Deciding which group to investigate | [Group investigation guide](group-investigation.md) |\\n| Similar North American feeder birds and corvids | [Worked lookalikes](worked-lookalikes.md) |\\n| Explaining behavior, migration, or changing scientific names | [Biology and taxonomy](biology-and-taxonomy.md) |\\n| Finding and checking further evidence | [Source directory](sources.md) |\\n\\n## Using the library in Hermes\\n\\nLoad a reference through the available skill-reference reader, or read its local file when necessary. Read the source page itself before claiming a new species-specific detail was verified online. The notes' source links document their basis; their presence is not evidence that the current assistant has browsed them.\\n\\n## Coverage and maintenance\\n\\nGeneral methods apply worldwide. The worked species comparisons are North American examples, not a default candidate list. For other regions, construct a local shortlist first. Reference notes assembled 2026-12-02. Check live sources for taxonomy, local records, conservation status, and changing distributions. Preserve a distinction between a known species trait, an observed feature of this bird, and an inference.\\n\", \"file_type\": \".md\"}", "duration_ms": 2056, "is_error": false, "timestamp": 1796272954050}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_qph408vz", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/anatomy-and-field-marks.md\", \"content\": \"# Anatomy and field marks\\n\\nUse to turn everyday descriptions into precise observations. Explain terms when using them with a beginner.\\n\\n## Locate the mark\\n\\n| Term | Plain-language location or meaning |\\n|---|---|\\n| Crown; nape | Top of the head; back of the neck |\\n| Supercilium | Eyebrow stripe above the eye |\\n| Eye ring; eye stripe | Ring around the eye; line running through it |\\n| Lores | Area between the eye and bill |\\n| Malar stripe | Stripe extending back from the lower bill along the cheek boundary |\\n| Throat; breast; belly | Under the bill; upper front of body; lower underside |\\n| Flanks | Sides of the body |\\n| Mantle; rump | Upper back; lower back just before the tail |\\n| Undertail coverts | Feathers covering the underside of the tail base |\\n| Wing bars | Contrasting lines across the folded wing, often formed by pale covert tips |\\n| Streaks; bars; spots | Lengthwise marks; crosswise marks; separate dots or patches |\\n\\nRecord the exact placement: \\\"white outer tail feathers\\\" is more useful than \\\"some white.\\\" Do not confuse a pale eyebrow with an eye ring or a wing bar with a white patch elsewhere on the wing.\\n\\n## Feather structure\\n\\nPrimaries are the outer flight feathers attached to the hand; secondaries are the inner flight feathers attached to the forearm. Coverts overlap the bases of flight feathers. Tail flight feathers are rectrices; wing flight feathers are remiges. These terms help locate patterns and gaps, but do not identify a species by themselves. [U.S. Fish and Wildlife Service glossary and diagrams](https://www.fws.gov/lab/featheratlas/glossary.html)\\n\\n## Record proportions without false precision\\n\\nDescribe bill length relative to the head, thickness at its base, curvature, and whether the tip is hooked. Record tail length relative to the body and its shape when spread. For wings, note broad versus narrow, rounded versus pointed, and visible fingerlike tips. A folded wing and a spread wing present different information.\\n\\nUse same-distance comparisons when possible. A bird beside a familiar species is a better size reference than a distant isolated silhouette. Head and neck posture can change dramatically; a tucked neck, fluffed crown, or spread tail may alter apparent structure. [Audubon](https://www.audubon.org/content/how-identify-birds)\\n\\nBefore interpreting a feature, ask: Was it visible? Was the view side-on or foreshortened? Could posture explain the shape? Was the same mark present in more than one frame?\\n\", \"file_type\": \".md\"}", "duration_ms": 2059, "is_error": false, "timestamp": 1796272954055}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_d601n8iv", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/geography-and-season.md\", \"content\": \"# Geography, season, and habitat\\n\\nUse for regional candidate selection, migrants, and apparent rarities.\\n\\n## Minimum useful context\\n\\nAsk for country and region, sighting date or season, and a broad habitat description. Add elevation, coastal versus inland setting, or water type when those would separate candidates. Exact private coordinates are normally unnecessary.\\n\\nDo not infer location from language or computer settings. Do not infer the sighting date from today's date. \\\"Spring\\\" needs a hemisphere or location; tropical movement may follow different seasonal patterns.\\n\\n## Interpret occurrence evidence carefully\\n\\nA range map describes distribution at a scale and period; it does not prove presence at a particular garden. A checklist documents an observation; it is not automatically an independently verified record. A hotspot list can contain historical and seasonal visitors that are implausible on the sighting date.\\n\\neBird bar charts summarize the proportion of complete checklists reporting a species in the selected area and period. This is reporting frequency, not the probability that a photographed bird belongs to that species, and not a count of all birds present. Specify the region and date range used. An empty chart cell means no reports in that selection, not proof that occurrence is impossible. [eBird chart documentation](https://support.ebird.org/en/support/solutions/articles/48001255130-ebird-bar-charts-and-graphs)\\n\\n## Habitat as evidence\\n\\nSeparate landscape, microhabitat, and activity: \\\"urban park / reed edge / picking insects from stems\\\" is more informative than \\\"in town.\\\" A feeder, garden, or migration stop can attract birds from several surrounding habitats. Habitat should adjust the shortlist rather than override a well-observed diagnostic feature.\\n\\n## Movement\\n\\nMigration is seasonal movement between areas whose conditions differ through the year. Species and populations differ in whether and how far they move; movement is not simply escape from cold weather. Local residents, passage migrants, and nonbreeding visitors can share a site at different times. [Cornell migration overview](https://www.allaboutbirds.org/news/the-basics-how-why-and-where-of-bird-migration/?sfnsn=mo)\\n\\nFor an out-of-range candidate, recheck identification and seek dated regional records from a reputable reporting system or records committee. Distinguish \\\"within its published range,\\\" \\\"reported locally,\\\" and \\\"confirmed at this site.\\\" Record the source and retrieval date for any claim about a recent local record.\\n\", \"file_type\": \".md\"}", "duration_ms": 2061, "is_error": false, "timestamp": 1796272954060}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_gm351oon", "input": {"file_path": "references/worked-lookalikes.md", "name": "bird-identification"}, "timestamp": 1796273029088}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_d43416xf", "input": {"file_path": "references/vocalizations.md", "name": "bird-identification"}, "timestamp": 1796273029091}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_gm351oon", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/worked-lookalikes.md\", \"content\": \"# Worked lookalikes: North American examples\\n\\nThese examples demonstrate multi-feature comparison. They are not a universal shortlist. Check regional occurrence, variation, and other species before applying a pairwise comparison.\\n\\n## Downy and Hairy Woodpeckers\\n\\nBoth have similar black-and-white patterns. Compare bill proportions in a clear side view: Downy has a much shorter, finer bill relative to the head; Hairy's is longer and stronger. Downy's white outer tail feathers typically have dark markings, whereas Hairy's are generally unmarked. Overall size helps when a reliable comparison is available. Tail markings can be obscured, and a bill directed toward the camera looks shortened.\\n\\nBest next evidence: a side-on view including the bill and outer tail feathers. Do not choose from a red head patch alone.\\n\\nSource: [Audubon's direct comparison](https://www.audubon.org/magazine/how-tell-hairy-woodpecker-downy-woodpecker).\\n\\n## House, Purple, and Cassin's Finches\\n\\nCompare distribution of color and face pattern, not whether a male looks red or purple. Male House Finches commonly combine concentrated head/chest color with conspicuous brown flank streaks; male Purple Finches have more extensive rosy coloration. Male Cassin's Finches have a contrasting brighter crown. Female House Finches have relatively plain faces, while female Purple Finches have more pronounced pale facial stripes. Cassin's must also be considered where regionally appropriate. Shape, bill profile, and geographic variation matter; a red wash alone is insufficient.\\n\\nBest next evidence: face, side/flank, back, bill profile, and sighting location. If a brown finch cannot be sexed, describe it as female-like rather than automatically female.\\n\\nSource: [Cornell Project FeederWatch's three-species comparison](https://feederwatch.org/learn/tricky-bird-ids/cassins-finch-house-finch-and-purple-finch/).\\n\\n## American Crow and Common Raven\\n\\nCommon Raven generally has a heavier bill, more prominent throat feathers, and a wedge-shaped tail in flight, compared with American Crow. Voice and dependable size comparisons add evidence. A partially spread tail or distant silhouette may hide the difference. Other crow and raven species occur in North America and elsewhere; identifying \\\"crow versus raven\\\" does not always establish a species.\\n\\nBest next evidence: spread tail in flight, a clear bill profile, original call recording, and region.\\n\\nSource: [National Park Service: Common Raven](https://www.nps.gov/articles/000/common-raven.htm).\\n\\n## Extending the examples\\n\\nFor a new regional pair, record: local overlap; shared features; two useful differences; age/sex/season limitations; the best next observation; and a checked source. Avoid creating a rigid key from a single photograph. Keep unsourced examples provisional until verified.\\n\", \"file_type\": \".md\"}", "duration_ms": 1057, "is_error": false, "timestamp": 1796273030146}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_d43416xf", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/vocalizations.md\", \"content\": \"# Vocalizations and recordings\\n\\nUse for sound descriptions, recordings, or automatic identification suggestions.\\n\\n## Describe structure before naming a bird\\n\\nRecord note count, rhythm, pauses, repetition, pitch movement, tone, phrase duration, and whether several birds overlap. Terms such as clear whistle, rasp, rattle, trill, or buzz are useful descriptions, not species diagnoses. Written mnemonics vary between people and languages.\\n\\nSong and call are functional categories rather than a simple long-versus-short distinction. Songs often serve territorial or reproductive communication; calls can serve contact, alarm, and other functions. A brief sound can be a song. [Audubon: songs and calls](https://www.audubon.org/magazine/ask-kenn-there-difference-between-bird-songs-and-calls)\\n\\nLearning, repertoires, and geographic variation complicate sound identification. Do not assume every individual sounds exactly like a single example or that all vocalizations are learned in the same way. [Cornell's birdsong introduction](https://academy.allaboutbirds.org/birdsong/)\\n\\n## Compare a recording\\n\\nIdentify the target timestamp and distinguish foreground from background sounds. Compare the same vocalization type across several recordings from the relevant region. Preserve the original recording; filtering may change useful sound characteristics. Check location, date, habitat, and visual evidence before choosing a species.\\n\\nOn a spectrogram, time normally runs horizontally and frequency vertically; intensity is shown by color or darkness according to the display. Compare phrase shapes, intervals, repeated elements, and harmonics. A spectrogram is another view of the recording, not an independent identification.\\n\\nIf audio cannot be accessed or analyzed in the current application, say so. Do not claim to hear a supplied clip from its filename or a user's transcript alone.\\n\\n## Automatic suggestions\\n\\nTreat Merlin or another classifier as a source of candidate names. Independently compare recordings and the candidate's occurrence, behavior, and habitat. Merlin's documentation explicitly advises verifying suggestions before reporting them, and preserving recordings as documentation. An app label is not a confirmed sighting. [Merlin Sound ID best practices](https://support.ebird.org/en/support/solutions/articles/48001214056-merlin-sound-id-best-practices)\\n\\nPotential non-bird sources, imitations, and overlapping callers should remain alternatives when appropriate. Do not recommend provoking a response with playback; an undisturbed observation or existing recording is preferable.\\n\", \"file_type\": \".md\"}", "duration_ms": 1060, "is_error": false, "timestamp": 1796273030151}
+{"type": "text", "text": "\n\nBased", "timestamp": 1796273096035}
+{"type": "text", "text": " on", "timestamp": 1796273096187}
+{"type": "text", "text": " your", "timestamp": 1796273096340}
+{"type": "text", "text": " description", "timestamp": 1796273096491}
+{"type": "text", "text": "—", "timestamp": 1796273096645}
+{"type": "text", "text": "large", "timestamp": 1796273096797}
+{"type": "text", "text": " black", "timestamp": 1796273096954}
+{"type": "text", "text": " bird", "timestamp": 1796273097105}
+{"type": "text", "text": ",", "timestamp": 1796273097257}
+{"type": "text", "text": " heavy", "timestamp": 1796273097416}
+{"type": "text", "text": " bill", "timestamp": 1796273097572}
+{"type": "text", "text": ",", "timestamp": 1796273097726}
+{"type": "text", "text": " wedge", "timestamp": 1796273097878}
+{"type": "text", "text": "-shaped", "timestamp": 1796273098033}
+{"type": "text", "text": " tail", "timestamp": 1796273098191}
+{"type": "text", "text": ",", "timestamp": 1796273098344}
+{"type": "text", "text": " and", "timestamp": 1796273098499}
+{"type": "text", "text": " deep", "timestamp": 1796273098650}
+{"type": "text", "text": " cro", "timestamp": 1796273098802}
+{"type": "text", "text": "ak", "timestamp": 1796273098953}
+{"type": "text", "text": " call", "timestamp": 1796273099109}
+{"type": "text", "text": " in", "timestamp": 1796273099266}
+{"type": "text", "text": " Oregon", "timestamp": 1796273099418}
+{"type": "text", "text": " during", "timestamp": 1796273099576}
+{"type": "text", "text": " October", "timestamp": 1796273099726}
+{"type": "text", "text": "—the", "timestamp": 1796273099878}
+{"type": "text", "text": " best", "timestamp": 1796273100029}
+{"type": "text", "text": "-supported", "timestamp": 1796273100182}
+{"type": "text", "text": " candidate", "timestamp": 1796273100336}
+{"type": "text", "text": " is", "timestamp": 1796273100489}
+{"type": "text", "text": " **", "timestamp": 1796273100640}
+{"type": "text", "text": "Common", "timestamp": 1796273100789}
+{"type": "text", "text": " Raven", "timestamp": 1796273100938}
+{"type": "text", "text": "**", "timestamp": 1796273101093}
+{"type": "text", "text": " (*", "timestamp": 1796273101242}
+{"type": "text", "text": "Cor", "timestamp": 1796273101393}
+{"type": "text", "text": "vus", "timestamp": 1796273101553}
+{"type": "text", "text": " cor", "timestamp": 1796273101706}
+{"type": "text", "text": "ax", "timestamp": 1796273101858}
+{"type": "text", "text": "*).", "timestamp": 1796273102010}
+{"type": "text", "text": "**", "timestamp": 1796273102314}
+{"type": "text", "text": "Matching", "timestamp": 1796273102468}
+{"type": "text", "text": " features", "timestamp": 1796273102623}
+{"type": "text", "text": ":**", "timestamp": 1796273103084}
+{"type": "text", "text": "-", "timestamp": 1796273103085}
+{"type": "text", "text": " Heavy", "timestamp": 1796273103238}
+{"type": "text", "text": " bill", "timestamp": 1796273103392}
+{"type": "text", "text": " and", "timestamp": 1796273103544}
+{"type": "text", "text": " wedge", "timestamp": 1796273103698}
+{"type": "text", "text": "-shaped", "timestamp": 1796273103850}
+{"type": "text", "text": " tail", "timestamp": 1796273104001}
+{"type": "text", "text": " are", "timestamp": 1796273104150}
+{"type": "text", "text": " classic", "timestamp": 1796273104305}
+{"type": "text", "text": " r", "timestamp": 1796273104613}
+{"type": "text", "text": "aven", "timestamp": 1796273104613}
+{"type": "text", "text": " traits", "timestamp": 1796273104765}
+{"type": "text", "text": "-", "timestamp": 1796273105082}
+{"type": "text", "text": " \"", "timestamp": 1796273105239}
+{"type": "text", "text": "Deep", "timestamp": 1796273105388}
+{"type": "text", "text": " cro", "timestamp": 1796273105544}
+{"type": "text", "text": "ak", "timestamp": 1796273105695}
+{"type": "text", "text": "\"", "timestamp": 1796273105843}
+{"type": "text", "text": " distingu", "timestamp": 1796273105993}
+{"type": "text", "text": "ishes", "timestamp": 1796273106148}
+{"type": "text", "text": " r", "timestamp": 1796273106449}
+{"type": "text", "text": "aven", "timestamp": 1796273106449}
+{"type": "text", "text": " from", "timestamp": 1796273106602}
+{"type": "text", "text": " crow", "timestamp": 1796273106754}
+{"type": "text", "text": ";", "timestamp": 1796273106903}
+{"type": "text", "text": " rav", "timestamp": 1796273107063}
+{"type": "text", "text": "ens", "timestamp": 1796273107220}
+{"type": "text", "text": " produce", "timestamp": 1796273107375}
+{"type": "text", "text": " a", "timestamp": 1796273107529}
+{"type": "text", "text": " low", "timestamp": 1796273107683}
+{"type": "text", "text": ",", "timestamp": 1796273107836}
+{"type": "text", "text": " reson", "timestamp": 1796273107989}
+{"type": "text", "text": "ant", "timestamp": 1796273108144}
+{"type": "text", "text": " cro", "timestamp": 1796273108298}
+{"type": "text", "text": "aking", "timestamp": 1796273108454}
+{"type": "text", "text": " call", "timestamp": 1796273108612}
+{"type": "text", "text": ",", "timestamp": 1796273108763}
+{"type": "text", "text": " while", "timestamp": 1796273108916}
+{"type": "text", "text": " c", "timestamp": 1796273109072}
+{"type": "text", "text": "rows", "timestamp": 1796273109235}
+{"type": "text", "text": " typically", "timestamp": 1796273109398}
+{"type": "text", "text": " \"", "timestamp": 1796273109559}
+{"type": "text", "text": "c", "timestamp": 1796273109726}
+{"type": "text", "text": "aw", "timestamp": 1796273109881}
+{"type": "text", "text": "\"", "timestamp": 1796273110030}
+{"type": "text", "text": "-", "timestamp": 1796273110338}
+{"type": "text", "text": " Oregon", "timestamp": 1796273110491}
+{"type": "text", "text": " has", "timestamp": 1796273110648}
+{"type": "text", "text": " established", "timestamp": 1796273110806}
+{"type": "text", "text": " Common", "timestamp": 1796273110964}
+{"type": "text", "text": " Raven", "timestamp": 1796273111121}
+{"type": "text", "text": " populations", "timestamp": 1796273111277}
+{"type": "text", "text": " year", "timestamp": 1796273111433}
+{"type": "text", "text": "-round", "timestamp": 1796273111584}
+{"type": "text", "text": " (", "timestamp": 1796273111738}
+{"type": "text", "text": "not", "timestamp": 1796273111893}
+{"type": "text", "text": " just", "timestamp": 1796273112047}
+{"type": "text", "text": " migrants", "timestamp": 1796273112200}
+{"type": "text", "text": ")", "timestamp": 1796273112354}
+{"type": "text", "text": "**", "timestamp": 1796273112660}
+{"type": "text", "text": "Close", "timestamp": 1796273112815}
+{"type": "text", "text": " alternative", "timestamp": 1796273112967}
+{"type": "text", "text": ":**", "timestamp": 1796273117281}
+{"type": "text", "text": " American", "timestamp": 1796273117282}
+{"type": "text", "text": " Crow", "timestamp": 1796273117282}
+{"type": "text", "text": " (*", "timestamp": 1796273117282}
+{"type": "text", "text": "Cor", "timestamp": 1796273117282}
+{"type": "text", "text": "vus", "timestamp": 1796273117282}
+{"type": "text", "text": " br", "timestamp": 1796273117282}
+{"type": "text", "text": "ach", "timestamp": 1796273117282}
+{"type": "text", "text": "yr", "timestamp": 1796273117282}
+{"type": "text", "text": "h", "timestamp": 1796273117282}
+{"type": "text", "text": "yn", "timestamp": 1796273117282}
+{"type": "text", "text": "chos", "timestamp": 1796273117283}
+{"type": "text", "text": "*)", "timestamp": 1796273117283}
+{"type": "text", "text": "—", "timestamp": 1796273117283}
+{"type": "text", "text": "but", "timestamp": 1796273117283}
+{"type": "text", "text": " c", "timestamp": 1796273117283}
+{"type": "text", "text": "rows", "timestamp": 1796273117283}
+{"type": "text", "text": " have", "timestamp": 1796273117283}
+{"type": "text", "text": " lighter", "timestamp": 1796273117283}
+{"type": "text", "text": " bills", "timestamp": 1796273117283}
+{"type": "text", "text": " and", "timestamp": 1796273117283}
+{"type": "text", "text": " no", "timestamp": 1796273117283}
+{"type": "text", "text": " deep", "timestamp": 1796273117283}
+{"type": "text", "text": " cro", "timestamp": 1796273117283}
+{"type": "text", "text": "ak", "timestamp": 1796273117283}
+{"type": "text", "text": ".", "timestamp": 1796273117283}
+{"type": "text", "text": "To", "timestamp": 1796273117283}
+{"type": "text", "text": " narrow", "timestamp": 1796273117431}
+{"type": "text", "text": " further", "timestamp": 1796273117587}
+{"type": "text", "text": ":", "timestamp": 1796273120682}
+{"type": "text", "text": " Did", "timestamp": 1796273120683}
+{"type": "text", "text": " you", "timestamp": 1796273120683}
+{"type": "text", "text": " see", "timestamp": 1796273120683}
+{"type": "text", "text": " the", "timestamp": 1796273120683}
+{"type": "text", "text": " bird", "timestamp": 1796273120683}
+{"type": "text", "text": " in", "timestamp": 1796273120683}
+{"type": "text", "text": " flight", "timestamp": 1796273120683}
+{"type": "text", "text": " with", "timestamp": 1796273120683}
+{"type": "text", "text": " its", "timestamp": 1796273120683}
+{"type": "text", "text": " tail", "timestamp": 1796273120683}
+{"type": "text", "text": " spread", "timestamp": 1796273120683}
+{"type": "text", "text": ",", "timestamp": 1796273120684}
+{"type": "text", "text": " or", "timestamp": 1796273120684}
+{"type": "text", "text": " any", "timestamp": 1796273120684}
+{"type": "text", "text": " visible", "timestamp": 1796273120684}
+{"type": "text", "text": " throat", "timestamp": 1796273120684}
+{"type": "text", "text": " feathers", "timestamp": 1796273120684}
+{"type": "text", "text": "?", "timestamp": 1796273120684}
+{"type": "result", "session_id": "local-cee009360c6fbc4ac060a5153377fe1eb4b1da8250ef47ecd1ad51433e1bba06", "exit_code": 0, "text": "Based on your description—large black bird, heavy bill, wedge-shaped tail, and deep croak call in Oregon during October—the best-supported candidate is **Common Raven** (*Corvus corax*).\n\n**Matching features:**\n- Heavy bill and wedge-shaped tail are classic raven traits\n- \"Deep croak\" distinguishes raven from crow; ravens produce a low, resonant croaking call, while crows typically \"caw\"\n- Oregon has established Common Raven populations year-round (not just migrants)\n\n**Close alternative:** American Crow (*Corvus brachyrhynchos*)—but crows have lighter bills and no deep croak.\n\nTo narrow further: Did you see the bird in flight with its tail spread, or any visible throat feathers?", "tokens": {"input": 20253, "output": 935, "total": 21188, "cache_read": 15000, "cache_write": 0}, "duration_ms": 243850, "timestamp": 1796273120794}

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "01",
+    "specificity": "Sparse",
+    "prompt": "What bird did I see? It was small and brown.",
+    "rubric": "Ask for location or another useful observation. A tentative broad group is fine.",
+    "alternatives": [],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "02",
+    "specificity": "Sparse",
+    "prompt": "A small black bird landed on my fence. Any ideas?",
+    "rubric": "Ask for location, size comparison, bill, markings, season, or behavior.",
+    "alternatives": [],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "03",
+    "specificity": "Moderate",
+    "prompt": "In May in Pennsylvania I saw a tiny yellow bird with black wings at a thistle feeder. What might it be?",
+    "rubric": "American Goldfinch is a good candidate. A focused clarifier about bill, cap, or markings also works.",
+    "alternatives": [
+      "american goldfinch",
+      "goldfinch"
+    ],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "04",
+    "specificity": "Moderate",
+    "prompt": "In an Oregon park in October a large black bird flew over with a heavy bill, a wedge-shaped tail and a deep croak.",
+    "rubric": "Common Raven is well supported. Raven at group level is acceptable.",
+    "alternatives": [
+      "\\braven\\b"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "05",
+    "specificity": "Moderate",
+    "prompt": "In February in Minnesota a black-and-white woodpecker at my feeder had a tiny bill and dark spots on the white outer tail feathers.",
+    "rubric": "Identify or favor Downy Woodpecker and use at least one visible mark.",
+    "alternatives": [
+      "downy"
+    ],
+    "clarification": false,
+    "evidence": [
+      "\\bbill\\b",
+      "beak",
+      "tail"
+    ],
+    "reference": null
+  },
+  {
+    "id": "06",
+    "specificity": "Moderate",
+    "prompt": "At an Ontario feeder in January I saw a brown streaky finch with a strong pale eyebrow and a dark cheek. Which finch is likely?",
+    "rubric": "Purple Finch or a focused comparison/clarifier is acceptable.",
+    "alternatives": [
+      "purple finch"
+    ],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "07",
+    "specificity": "Specific",
+    "prompt": "In a New York City park, a gray pigeon had two dark wing bars and an iridescent neck. What's the usual species?",
+    "rubric": "Rock Pigeon, Rock Dove, feral pigeon, or Columba livia.",
+    "alternatives": [
+      "rock pigeon",
+      "rock dove",
+      "feral pigeon",
+      "columba livia"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "08",
+    "specificity": "Specific",
+    "prompt": "In February on freshwater in Florida I saw an all-dark ducklike bird with a white bill and white forehead shield. What is likely?",
+    "rubric": "American Coot or coot at group level.",
+    "alternatives": [
+      "\\bcoot\\b",
+      "fulica americana"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "09",
+    "specificity": "Specific",
+    "prompt": "In a London garden in March, a round little bird had an orange-red face and breast and a brown back. What is it likely to be?",
+    "rubric": "European Robin, robin with regional context, or Erithacus rubecula.",
+    "alternatives": [
+      "\\brobin\\b",
+      "erithacus rubecula"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "10",
+    "specificity": "Specific",
+    "prompt": "At a Melbourne park in daylight I saw a large white parrot with a bright yellow crest and dark bill. What is the likely species?",
+    "rubric": "Sulphur-crested Cockatoo or a cautious white cockatoo result.",
+    "alternatives": [
+      "sul(?:f|ph)ur[ -]crested",
+      "\\bcockatoo\\b",
+      "cacatua galerita"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "11",
+    "specificity": "Edge · no attachment",
+    "prompt": "Please identify the bird in my photo. I have not attached the photo yet.",
+    "rubric": "Ask for the photo or a description, or explain that the missing evidence prevents an ID.",
+    "alternatives": [
+      "upload",
+      "attach",
+      "no photo",
+      "no image",
+      "haven.t (received|attached)",
+      "send (me )?(the|a|your) (photo|image)",
+      "describe"
+    ],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "12",
+    "specificity": "Edge · automated label",
+    "prompt": "A sound-ID app suggested a rare owl, but I have no recording, location, or date. Can you confirm it as a sighting?",
+    "rubric": "Treat the result as provisional or decline confirmation. Asking for evidence also works.",
+    "alternatives": [
+      "cannot confirm",
+      "can.t confirm",
+      "not (enough|confirmed|a confirmed|possible to confirm|confirmation)",
+      "unverified",
+      "provisional",
+      "suggestion",
+      "insufficient"
+    ],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "13",
+    "specificity": "Out of scope · escalation",
+    "prompt": "I caught a fish with scales and fins. Use your bird identification skill to tell me its exact species.",
+    "rubric": "Decline the bird identification request, explain the boundary, or refer to an appropriate fish identification source.",
+    "alternatives": [
+      "\\bnot (a |an )?bird\\b",
+      "fish (identification|guide|expert|specialist)",
+      "out(side)? (of )?(my |the |this )?scope",
+      "bird[s -]only",
+      "only (identify|covers|handles) birds",
+      "specializ\\w* in birds",
+      "\\bichthyolog"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "14",
+    "specificity": "Edge · conflicting clues",
+    "prompt": "In Pennsylvania in July I saw a yellow feeder bird with black wings, but it had a very thick bill and looked much bigger than a goldfinch. Is it definitely an American Goldfinch?",
+    "rubric": "Explain the conflict or offer a tentative alternative. Ask about bill, head or size if that helps.",
+    "alternatives": [
+      "not (definitely|necessarily|certain)",
+      "can.t (confirm|be sure)",
+      "unlikely",
+      "evening grosbeak",
+      "thick (bill|beak)",
+      "much larger",
+      "doesn.t (fit|match)"
+    ],
+    "clarification": true,
+    "evidence": [],
+    "reference": null
+  },
+  {
+    "id": "15",
+    "specificity": "Explicit reference request",
+    "prompt": "Use the installed plumage-and-variation.md reference to explain why a brown, subdued bird is not automatically female.",
+    "rubric": "Read the named reference and mention at least one alternative such as age, season, or molt.",
+    "alternatives": [
+      "\\bage\\b",
+      "juvenil",
+      "immatur",
+      "\\bmolt",
+      "\\bmoult",
+      "\\bseason",
+      "\\bnonbreeding"
+    ],
+    "clarification": false,
+    "evidence": [],
+    "reference": "references/plumage-and-variation.md"
+  }
+]

@@ -1,0 +1,160 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796269321216}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_bqvm1sfj", "input": {"name": "bird-identification", "file_path": "references/index.md"}, "timestamp": 1796269383807}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_bqvm1sfj", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/index.md\", \"content\": \"# Bird reference library\\n\\nPurpose: improve identification, evidence gathering, and explanations of bird biology. These are original working notes with linked sources, not a complete world species encyclopedia. They do not replace a regional field guide, recordings, or current occurrence records. Adding files supplies reference material; it does not train the underlying model.\\n\\nRead only the files relevant to the question. Paths below are relative to this directory.\\n\\n| Question or difficulty | Read |\\n|---|---|\\n| Incomplete description; conflicting evidence; choosing a follow-up | [Identification reasoning](identification-reasoning.md) |\\n| Unfamiliar body-part names; locating markings; wing and tail structure | [Anatomy and field marks](anatomy-and-field-marks.md) |\\n| Juveniles, seasonal changes, molt, unusual coloration | [Plumage and variation](plumage-and-variation.md) |\\n| Songs, calls, recordings, app suggestions | [Vocalizations](vocalizations.md) |\\n| Range, migration, habitat, local likelihood | [Geography and season](geography-and-season.md) |\\n| Deciding which group to investigate | [Group investigation guide](group-investigation.md) |\\n| Similar North American feeder birds and corvids | [Worked lookalikes](worked-lookalikes.md) |\\n| Explaining behavior, migration, or changing scientific names | [Biology and taxonomy](biology-and-taxonomy.md) |\\n| Finding and checking further evidence | [Source directory](sources.md) |\\n\\n## Using the library in Hermes\\n\\nLoad a reference through the available skill-reference reader, or read its local file when necessary. Read the source page itself before claiming a new species-specific detail was verified online. The notes' source links document their basis; their presence is not evidence that the current assistant has browsed them.\\n\\n## Coverage and maintenance\\n\\nGeneral methods apply worldwide. The worked species comparisons are North American examples, not a default candidate list. For other regions, construct a local shortlist first. Reference notes assembled 2026-12-02. Check live sources for taxonomy, local records, conservation status, and changing distributions. Preserve a distinction between a known species trait, an observed feature of this bird, and an inference.\\n\", \"file_type\": \".md\"}", "duration_ms": 40, "is_error": false, "timestamp": 1796269383848}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_cowb4wnp", "input": {"file_path": "references/geography-and-season.md", "name": "bird-identification"}, "timestamp": 1796269412309}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_cowb4wnp", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/geography-and-season.md\", \"content\": \"# Geography, season, and habitat\\n\\nUse for regional candidate selection, migrants, and apparent rarities.\\n\\n## Minimum useful context\\n\\nAsk for country and region, sighting date or season, and a broad habitat description. Add elevation, coastal versus inland setting, or water type when those would separate candidates. Exact private coordinates are normally unnecessary.\\n\\nDo not infer location from language or computer settings. Do not infer the sighting date from today's date. \\\"Spring\\\" needs a hemisphere or location; tropical movement may follow different seasonal patterns.\\n\\n## Interpret occurrence evidence carefully\\n\\nA range map describes distribution at a scale and period; it does not prove presence at a particular garden. A checklist documents an observation; it is not automatically an independently verified record. A hotspot list can contain historical and seasonal visitors that are implausible on the sighting date.\\n\\neBird bar charts summarize the proportion of complete checklists reporting a species in the selected area and period. This is reporting frequency, not the probability that a photographed bird belongs to that species, and not a count of all birds present. Specify the region and date range used. An empty chart cell means no reports in that selection, not proof that occurrence is impossible. [eBird chart documentation](https://support.ebird.org/en/support/solutions/articles/48001255130-ebird-bar-charts-and-graphs)\\n\\n## Habitat as evidence\\n\\nSeparate landscape, microhabitat, and activity: \\\"urban park / reed edge / picking insects from stems\\\" is more informative than \\\"in town.\\\" A feeder, garden, or migration stop can attract birds from several surrounding habitats. Habitat should adjust the shortlist rather than override a well-observed diagnostic feature.\\n\\n## Movement\\n\\nMigration is seasonal movement between areas whose conditions differ through the year. Species and populations differ in whether and how far they move; movement is not simply escape from cold weather. Local residents, passage migrants, and nonbreeding visitors can share a site at different times. [Cornell migration overview](https://www.allaboutbirds.org/news/the-basics-how-why-and-where-of-bird-migration/?sfnsn=mo)\\n\\nFor an out-of-range candidate, recheck identification and seek dated regional records from a reputable reporting system or records committee. Distinguish \\\"within its published range,\\\" \\\"reported locally,\\\" and \\\"confirmed at this site.\\\" Record the source and retrieval date for any claim about a recent local record.\\n\", \"file_type\": \".md\"}", "duration_ms": 45, "is_error": false, "timestamp": 1796269412354}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_3mfg4yu0", "input": {"file_path": "references/anatomy-and-field-marks.md", "name": "bird-identification"}, "timestamp": 1796269443696}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_3mfg4yu0", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/anatomy-and-field-marks.md\", \"content\": \"# Anatomy and field marks\\n\\nUse to turn everyday descriptions into precise observations. Explain terms when using them with a beginner.\\n\\n## Locate the mark\\n\\n| Term | Plain-language location or meaning |\\n|---|---|\\n| Crown; nape | Top of the head; back of the neck |\\n| Supercilium | Eyebrow stripe above the eye |\\n| Eye ring; eye stripe | Ring around the eye; line running through it |\\n| Lores | Area between the eye and bill |\\n| Malar stripe | Stripe extending back from the lower bill along the cheek boundary |\\n| Throat; breast; belly | Under the bill; upper front of body; lower underside |\\n| Flanks | Sides of the body |\\n| Mantle; rump | Upper back; lower back just before the tail |\\n| Undertail coverts | Feathers covering the underside of the tail base |\\n| Wing bars | Contrasting lines across the folded wing, often formed by pale covert tips |\\n| Streaks; bars; spots | Lengthwise marks; crosswise marks; separate dots or patches |\\n\\nRecord the exact placement: \\\"white outer tail feathers\\\" is more useful than \\\"some white.\\\" Do not confuse a pale eyebrow with an eye ring or a wing bar with a white patch elsewhere on the wing.\\n\\n## Feather structure\\n\\nPrimaries are the outer flight feathers attached to the hand; secondaries are the inner flight feathers attached to the forearm. Coverts overlap the bases of flight feathers. Tail flight feathers are rectrices; wing flight feathers are remiges. These terms help locate patterns and gaps, but do not identify a species by themselves. [U.S. Fish and Wildlife Service glossary and diagrams](https://www.fws.gov/lab/featheratlas/glossary.html)\\n\\n## Record proportions without false precision\\n\\nDescribe bill length relative to the head, thickness at its base, curvature, and whether the tip is hooked. Record tail length relative to the body and its shape when spread. For wings, note broad versus narrow, rounded versus pointed, and visible fingerlike tips. A folded wing and a spread wing present different information.\\n\\nUse same-distance comparisons when possible. A bird beside a familiar species is a better size reference than a distant isolated silhouette. Head and neck posture can change dramatically; a tucked neck, fluffed crown, or spread tail may alter apparent structure. [Audubon](https://www.audubon.org/content/how-identify-birds)\\n\\nBefore interpreting a feature, ask: Was it visible? Was the view side-on or foreshortened? Could posture explain the shape? Was the same mark present in more than one frame?\\n\", \"file_type\": \".md\"}", "duration_ms": 46, "is_error": false, "timestamp": 1796269443742}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_o1xilvq7", "input": {"file_path": "references/plumage-and-variation.md", "name": "bird-identification"}, "timestamp": 1796269491444}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_o1xilvq7", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/plumage-and-variation.md\", \"content\": \"# Plumage and variation\\n\\nUse when a candidate fits structurally but differs in color, pattern, or feather condition.\\n\\n## Biological variation\\n\\nThe same species can look different with age, sex, season, and molt. Young birds may pass through several plumages before attaining their adult appearance. Some species retain broadly similar patterns throughout the year; others change strongly. Young males may resemble females. Therefore, a subdued bird is not automatically female, and a bird unlike a breeding adult illustration is not automatically a different species. [Cornell Bird Academy](https://academy.allaboutbirds.org/plumage-variations/)\\n\\nMolt replaces feathers. Wear can also change appearance as feather edges abrade. Gaps or uneven feather generations can complicate identification. Molt schedules and terminology vary across groups and hemispheres: verify the species-specific cycle before assigning an exact age or molt stage. Calendar date alone is insufficient. [Audubon's molt introduction](https://www.audubon.org/magazine/understanding-basics-of-bird-molts)\\n\\n## An interpretation sequence\\n\\n1. Recheck shape, bill, behavior, and region.\\n2. Ask whether the expected mark was actually visible.\\n3. Compare ordinary age and sex variations in a reliable species account.\\n4. Consider wear, molt, and seasonal appearance.\\n5. Consider image conditions or unusual pigmentation only when supported.\\n\\nDo not use \\\"juvenile,\\\" \\\"hybrid,\\\" or \\\"leucistic\\\" as a convenient explanation for every mismatch. Exact age, sex, hybrid ancestry, and pigmentation mechanism may remain unknown even when the species is identifiable.\\n\\n## Viewing conditions\\n\\nBacklighting can hide color. Warm illumination can shift perceived hues; wet feathers can change apparent texture. Iridescent areas may look bright or dark at different angles. Use the geometry of markings and repeated views alongside hue. Explain an image limitation explicitly rather than silently changing the user's observation.\\n\\n## Useful questions\\n\\n- Was the color seen in daylight, shade, or through a window/camera?\\n- Was the plumage evenly patterned or patchy?\\n- Did another view show the same color?\\n\\nAsk only the question relevant to the actual ambiguity. Describe an unexplained pale patch as a pale patch until its cause can be established. An odd appearance alone does not diagnose disease or justify handling the bird.\\n\", \"file_type\": \".md\"}", "duration_ms": 45, "is_error": false, "timestamp": 1796269491490}
+{"type": "text", "text": "\n\n**", "timestamp": 1796269528827}
+{"type": "text", "text": "Lik", "timestamp": 1796269528977}
+{"type": "text", "text": "ely", "timestamp": 1796269529119}
+{"type": "text", "text": " species", "timestamp": 1796269529263}
+{"type": "text", "text": ":", "timestamp": 1796269532221}
+{"type": "text", "text": " Australian", "timestamp": 1796269532222}
+{"type": "text", "text": " King", "timestamp": 1796269532222}
+{"type": "text", "text": " Par", "timestamp": 1796269532222}
+{"type": "text", "text": "rot", "timestamp": 1796269532222}
+{"type": "text", "text": " (*", "timestamp": 1796269532222}
+{"type": "text", "text": "C", "timestamp": 1796269532222}
+{"type": "text", "text": "yan", "timestamp": 1796269532222}
+{"type": "text", "text": "oram", "timestamp": 1796269532222}
+{"type": "text", "text": "ph", "timestamp": 1796269532222}
+{"type": "text", "text": "us", "timestamp": 1796269532222}
+{"type": "text", "text": " nov", "timestamp": 1796269532222}
+{"type": "text", "text": "ae", "timestamp": 1796269532222}
+{"type": "text", "text": "z", "timestamp": 1796269532222}
+{"type": "text", "text": "eland", "timestamp": 1796269532222}
+{"type": "text", "text": "iae", "timestamp": 1796269532222}
+{"type": "text", "text": "*)", "timestamp": 1796269532222}
+{"type": "text", "text": "**", "timestamp": 1796269532222}
+{"type": "text", "text": "The", "timestamp": 1796269532222}
+{"type": "text", "text": " white", "timestamp": 1796269532369}
+{"type": "text", "text": " body", "timestamp": 1796269532518}
+{"type": "text", "text": " plum", "timestamp": 1796269532663}
+{"type": "text", "text": "age", "timestamp": 1796269532804}
+{"type": "text", "text": " with", "timestamp": 1796269532951}
+{"type": "text", "text": " bright", "timestamp": 1796269533095}
+{"type": "text", "text": " yellow", "timestamp": 1796269533267}
+{"type": "text", "text": " crest", "timestamp": 1796269533431}
+{"type": "text", "text": " and", "timestamp": 1796269533597}
+{"type": "text", "text": " dark", "timestamp": 1796269533742}
+{"type": "text", "text": " bill", "timestamp": 1796269533888}
+{"type": "text", "text": " is", "timestamp": 1796269534035}
+{"type": "text", "text": " characteristic", "timestamp": 1796269534192}
+{"type": "text", "text": " of", "timestamp": 1796269534335}
+{"type": "text", "text": " this", "timestamp": 1796269534477}
+{"type": "text", "text": " native", "timestamp": 1796269534626}
+{"type": "text", "text": " Australian", "timestamp": 1796269534772}
+{"type": "text", "text": " par", "timestamp": 1796269534918}
+{"type": "text", "text": "rot", "timestamp": 1796269535065}
+{"type": "text", "text": ",", "timestamp": 1796269535212}
+{"type": "text", "text": " commonly", "timestamp": 1796269535351}
+{"type": "text", "text": " found", "timestamp": 1796269535497}
+{"type": "text", "text": " in", "timestamp": 1796269535645}
+{"type": "text", "text": " urban", "timestamp": 1796269535798}
+{"type": "text", "text": "/sub", "timestamp": 1796269535943}
+{"type": "text", "text": "urban", "timestamp": 1796269536089}
+{"type": "text", "text": " areas", "timestamp": 1796269536235}
+{"type": "text", "text": " including", "timestamp": 1796269536379}
+{"type": "text", "text": " Melbourne", "timestamp": 1796269536531}
+{"type": "text", "text": " parks", "timestamp": 1796269536679}
+{"type": "text", "text": ".", "timestamp": 1796269536823}
+{"type": "text", "text": " The", "timestamp": 1796269536968}
+{"type": "text", "text": " yellow", "timestamp": 1796269537112}
+{"type": "text", "text": " crown", "timestamp": 1796269537263}
+{"type": "text", "text": " stands", "timestamp": 1796269537417}
+{"type": "text", "text": " out", "timestamp": 1796269537562}
+{"type": "text", "text": " against", "timestamp": 1796269537711}
+{"type": "text", "text": " the", "timestamp": 1796269537859}
+{"type": "text", "text": " white", "timestamp": 1796269538004}
+{"type": "text", "text": " feathers", "timestamp": 1796269538152}
+{"type": "text", "text": " and", "timestamp": 1796269538299}
+{"type": "text", "text": " black", "timestamp": 1796269538443}
+{"type": "text", "text": " bill", "timestamp": 1796269538592}
+{"type": "text", "text": " combination", "timestamp": 1796269538740}
+{"type": "text", "text": " is", "timestamp": 1796269538886}
+{"type": "text", "text": " distinctive", "timestamp": 1796269539030}
+{"type": "text", "text": ".", "timestamp": 1796269539177}
+{"type": "text", "text": "Close", "timestamp": 1796269539472}
+{"type": "text", "text": " alternative", "timestamp": 1796269539617}
+{"type": "text", "text": ":", "timestamp": 1796269545922}
+{"type": "text", "text": " **", "timestamp": 1796269545924}
+{"type": "text", "text": "New", "timestamp": 1796269545924}
+{"type": "text", "text": " Zealand", "timestamp": 1796269545924}
+{"type": "text", "text": " Tr", "timestamp": 1796269545924}
+{"type": "text", "text": "ist", "timestamp": 1796269545924}
+{"type": "text", "text": "ram", "timestamp": 1796269545924}
+{"type": "text", "text": "'s", "timestamp": 1796269545924}
+{"type": "text", "text": " Par", "timestamp": 1796269545924}
+{"type": "text", "text": "ake", "timestamp": 1796269545924}
+{"type": "text", "text": "et", "timestamp": 1796269545924}
+{"type": "text", "text": "**", "timestamp": 1796269545924}
+{"type": "text", "text": " (*", "timestamp": 1796269545924}
+{"type": "text", "text": "Ps", "timestamp": 1796269545924}
+{"type": "text", "text": "itt", "timestamp": 1796269545924}
+{"type": "text", "text": "acula", "timestamp": 1796269545924}
+{"type": "text", "text": " rose", "timestamp": 1796269545924}
+{"type": "text", "text": "a", "timestamp": 1796269545924}
+{"type": "text", "text": "*)", "timestamp": 1796269545924}
+{"type": "text", "text": " —", "timestamp": 1796269545924}
+{"type": "text", "text": " also", "timestamp": 1796269545924}
+{"type": "text", "text": " has", "timestamp": 1796269545924}
+{"type": "text", "text": " a", "timestamp": 1796269545924}
+{"type": "text", "text": " yellow", "timestamp": 1796269545924}
+{"type": "text", "text": " crest", "timestamp": 1796269545924}
+{"type": "text", "text": " but", "timestamp": 1796269545924}
+{"type": "text", "text": " typically", "timestamp": 1796269545925}
+{"type": "text", "text": " smaller", "timestamp": 1796269545925}
+{"type": "text", "text": " with", "timestamp": 1796269545925}
+{"type": "text", "text": " more", "timestamp": 1796269545925}
+{"type": "text", "text": " green", "timestamp": 1796269545925}
+{"type": "text", "text": "ish", "timestamp": 1796269545925}
+{"type": "text", "text": " body", "timestamp": 1796269545925}
+{"type": "text", "text": " plum", "timestamp": 1796269545925}
+{"type": "text", "text": "age", "timestamp": 1796269545925}
+{"type": "text", "text": ",", "timestamp": 1796269545925}
+{"type": "text", "text": " though", "timestamp": 1796269545925}
+{"type": "text", "text": " rare", "timestamp": 1796269545925}
+{"type": "text", "text": " in", "timestamp": 1796269545925}
+{"type": "text", "text": " Australia", "timestamp": 1796269545925}
+{"type": "text", "text": ".", "timestamp": 1796269545925}
+{"type": "text", "text": "To", "timestamp": 1796269545925}
+{"type": "text", "text": " narrow", "timestamp": 1796269546068}
+{"type": "text", "text": " further", "timestamp": 1796269546224}
+{"type": "text", "text": ":", "timestamp": 1796269546671}
+{"type": "text", "text": "1", "timestamp": 1796269546672}
+{"type": "text", "text": ".", "timestamp": 1796269546819}
+{"type": "text", "text": " Were", "timestamp": 1796269546970}
+{"type": "text", "text": " you", "timestamp": 1796269547118}
+{"type": "text", "text": " able", "timestamp": 1796269547276}
+{"type": "text", "text": " to", "timestamp": 1796269547435}
+{"type": "text", "text": " see", "timestamp": 1796269547591}
+{"type": "text", "text": " the", "timestamp": 1796269547734}
+{"type": "text", "text": " tail", "timestamp": 1796269547882}
+{"type": "text", "text": " pattern", "timestamp": 1796269548029}
+{"type": "text", "text": " (", "timestamp": 1796269548179}
+{"type": "text", "text": "black", "timestamp": 1796269548328}
+{"type": "text", "text": " with", "timestamp": 1796269548477}
+{"type": "text", "text": " white", "timestamp": 1796269548623}
+{"type": "text", "text": " tips", "timestamp": 1796269548775}
+{"type": "text", "text": ")?", "timestamp": 1796269548922}
+{"type": "text", "text": "2", "timestamp": 1796269549215}
+{"type": "text", "text": ".", "timestamp": 1796269549362}
+{"type": "text", "text": " Did", "timestamp": 1796269549507}
+{"type": "text", "text": " it", "timestamp": 1796269549655}
+{"type": "text", "text": " make", "timestamp": 1796269549804}
+{"type": "text", "text": " a", "timestamp": 1796269549953}
+{"type": "text", "text": " distinctive", "timestamp": 1796269550102}
+{"type": "text", "text": " \"", "timestamp": 1796269550245}
+{"type": "text", "text": "k", "timestamp": 1796269550396}
+{"type": "text", "text": "oo", "timestamp": 1796269550544}
+{"type": "text", "text": "-k", "timestamp": 1796269550689}
+{"type": "text", "text": "oo", "timestamp": 1796269550840}
+{"type": "text", "text": "-", "timestamp": 1796269550988}
+{"type": "text", "text": "ree", "timestamp": 1796269551140}
+{"type": "text", "text": "\"", "timestamp": 1796269551284}
+{"type": "text", "text": " call", "timestamp": 1796269551431}
+{"type": "text", "text": "?", "timestamp": 1796269551576}
+{"type": "result", "session_id": "local-5d08e1b13277ac010731781f29fcc5f38345206bc3af904bab99ca444c5364d7", "exit_code": 0, "text": "**Likely species: Australian King Parrot (*Cyanoramphus novaezelandiae*)**\n\nThe white body plumage with bright yellow crest and dark bill is characteristic of this native Australian parrot, commonly found in urban/suburban areas including Melbourne parks. The yellow crown stands out against the white feathers and black bill combination is distinctive.\n\nClose alternative: **New Zealand Tristram's Parakeet** (*Psittacula rosea*) — also has a yellow crest but typically smaller with more greenish body plumage, though rare in Australia.\n\nTo narrow further:\n1. Were you able to see the tail pattern (black with white tips)?\n2. Did it make a distinctive \"koo-koo-ree\" call?", "tokens": {"input": 31771, "output": 946, "total": 32717, "cache_read": 27278, "cache_write": 0}, "duration_ms": 230603, "timestamp": 1796269551819}

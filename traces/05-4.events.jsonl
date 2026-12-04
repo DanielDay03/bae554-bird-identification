@@ -1,0 +1,129 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796270550245}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_zd7b5etv", "input": {"name": "bird-identification", "file_path": "references/index.md"}, "timestamp": 1796270646994}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_zd7b5etv", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/index.md\", \"content\": \"# Bird reference library\\n\\nPurpose: improve identification, evidence gathering, and explanations of bird biology. These are original working notes with linked sources, not a complete world species encyclopedia. They do not replace a regional field guide, recordings, or current occurrence records. Adding files supplies reference material; it does not train the underlying model.\\n\\nRead only the files relevant to the question. Paths below are relative to this directory.\\n\\n| Question or difficulty | Read |\\n|---|---|\\n| Incomplete description; conflicting evidence; choosing a follow-up | [Identification reasoning](identification-reasoning.md) |\\n| Unfamiliar body-part names; locating markings; wing and tail structure | [Anatomy and field marks](anatomy-and-field-marks.md) |\\n| Juveniles, seasonal changes, molt, unusual coloration | [Plumage and variation](plumage-and-variation.md) |\\n| Songs, calls, recordings, app suggestions | [Vocalizations](vocalizations.md) |\\n| Range, migration, habitat, local likelihood | [Geography and season](geography-and-season.md) |\\n| Deciding which group to investigate | [Group investigation guide](group-investigation.md) |\\n| Similar North American feeder birds and corvids | [Worked lookalikes](worked-lookalikes.md) |\\n| Explaining behavior, migration, or changing scientific names | [Biology and taxonomy](biology-and-taxonomy.md) |\\n| Finding and checking further evidence | [Source directory](sources.md) |\\n\\n## Using the library in Hermes\\n\\nLoad a reference through the available skill-reference reader, or read its local file when necessary. Read the source page itself before claiming a new species-specific detail was verified online. The notes' source links document their basis; their presence is not evidence that the current assistant has browsed them.\\n\\n## Coverage and maintenance\\n\\nGeneral methods apply worldwide. The worked species comparisons are North American examples, not a default candidate list. For other regions, construct a local shortlist first. Reference notes assembled 2026-12-02. Check live sources for taxonomy, local records, conservation status, and changing distributions. Preserve a distinction between a known species trait, an observed feature of this bird, and an inference.\\n\", \"file_type\": \".md\"}", "duration_ms": 41, "is_error": false, "timestamp": 1796270647035}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_c3ea0lx5", "input": {"file_path": "references/worked-lookalikes.md", "name": "bird-identification"}, "timestamp": 1796270677941}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_c3ea0lx5", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/worked-lookalikes.md\", \"content\": \"# Worked lookalikes: North American examples\\n\\nThese examples demonstrate multi-feature comparison. They are not a universal shortlist. Check regional occurrence, variation, and other species before applying a pairwise comparison.\\n\\n## Downy and Hairy Woodpeckers\\n\\nBoth have similar black-and-white patterns. Compare bill proportions in a clear side view: Downy has a much shorter, finer bill relative to the head; Hairy's is longer and stronger. Downy's white outer tail feathers typically have dark markings, whereas Hairy's are generally unmarked. Overall size helps when a reliable comparison is available. Tail markings can be obscured, and a bill directed toward the camera looks shortened.\\n\\nBest next evidence: a side-on view including the bill and outer tail feathers. Do not choose from a red head patch alone.\\n\\nSource: [Audubon's direct comparison](https://www.audubon.org/magazine/how-tell-hairy-woodpecker-downy-woodpecker).\\n\\n## House, Purple, and Cassin's Finches\\n\\nCompare distribution of color and face pattern, not whether a male looks red or purple. Male House Finches commonly combine concentrated head/chest color with conspicuous brown flank streaks; male Purple Finches have more extensive rosy coloration. Male Cassin's Finches have a contrasting brighter crown. Female House Finches have relatively plain faces, while female Purple Finches have more pronounced pale facial stripes. Cassin's must also be considered where regionally appropriate. Shape, bill profile, and geographic variation matter; a red wash alone is insufficient.\\n\\nBest next evidence: face, side/flank, back, bill profile, and sighting location. If a brown finch cannot be sexed, describe it as female-like rather than automatically female.\\n\\nSource: [Cornell Project FeederWatch's three-species comparison](https://feederwatch.org/learn/tricky-bird-ids/cassins-finch-house-finch-and-purple-finch/).\\n\\n## American Crow and Common Raven\\n\\nCommon Raven generally has a heavier bill, more prominent throat feathers, and a wedge-shaped tail in flight, compared with American Crow. Voice and dependable size comparisons add evidence. A partially spread tail or distant silhouette may hide the difference. Other crow and raven species occur in North America and elsewhere; identifying \\\"crow versus raven\\\" does not always establish a species.\\n\\nBest next evidence: spread tail in flight, a clear bill profile, original call recording, and region.\\n\\nSource: [National Park Service: Common Raven](https://www.nps.gov/articles/000/common-raven.htm).\\n\\n## Extending the examples\\n\\nFor a new regional pair, record: local overlap; shared features; two useful differences; age/sex/season limitations; the best next observation; and a checked source. Avoid creating a rigid key from a single photograph. Keep unsourced examples provisional until verified.\\n\", \"file_type\": \".md\"}", "duration_ms": 46, "is_error": false, "timestamp": 1796270677987}
+{"type": "text", "text": "\n\n**", "timestamp": 1796270731346}
+{"type": "text", "text": "Down", "timestamp": 1796270731480}
+{"type": "text", "text": "y", "timestamp": 1796270731617}
+{"type": "text", "text": " Wood", "timestamp": 1796270731758}
+{"type": "text", "text": "pe", "timestamp": 1796270731888}
+{"type": "text", "text": "cker", "timestamp": 1796270732026}
+{"type": "text", "text": "**", "timestamp": 1796270732165}
+{"type": "text", "text": " (*", "timestamp": 1796270732301}
+{"type": "text", "text": "Dry", "timestamp": 1796270732434}
+{"type": "text", "text": "ob", "timestamp": 1796270732572}
+{"type": "text", "text": "ates", "timestamp": 1796270732713}
+{"type": "text", "text": " pub", "timestamp": 1796270732850}
+{"type": "text", "text": "esc", "timestamp": 1796270732993}
+{"type": "text", "text": "ens", "timestamp": 1796270733136}
+{"type": "text", "text": "*)", "timestamp": 1796270733289}
+{"type": "text", "text": " —", "timestamp": 1796270733439}
+{"type": "text", "text": " black", "timestamp": 1796270733586}
+{"type": "text", "text": "-and", "timestamp": 1796270733729}
+{"type": "text", "text": "-white", "timestamp": 1796270733870}
+{"type": "text", "text": ",", "timestamp": 1796270734002}
+{"type": "text", "text": " tiny", "timestamp": 1796270734134}
+{"type": "text", "text": " bill", "timestamp": 1796270734273}
+{"type": "text", "text": ",", "timestamp": 1796270734406}
+{"type": "text", "text": " dark", "timestamp": 1796270734540}
+{"type": "text", "text": " spots", "timestamp": 1796270734675}
+{"type": "text", "text": " on", "timestamp": 1796270734821}
+{"type": "text", "text": " white", "timestamp": 1796270734963}
+{"type": "text", "text": " outer", "timestamp": 1796270735108}
+{"type": "text", "text": " tail", "timestamp": 1796270735252}
+{"type": "text", "text": " feathers", "timestamp": 1796270735397}
+{"type": "text", "text": " in", "timestamp": 1796270735536}
+{"type": "text", "text": " Minnesota", "timestamp": 1796270735673}
+{"type": "text", "text": " February", "timestamp": 1796270735806}
+{"type": "text", "text": ".", "timestamp": 1796270735945}
+{"type": "text", "text": " The", "timestamp": 1796270736081}
+{"type": "text", "text": " tail", "timestamp": 1796270736221}
+{"type": "text", "text": " marking", "timestamp": 1796270736356}
+{"type": "text", "text": " is", "timestamp": 1796270736496}
+{"type": "text", "text": " the", "timestamp": 1796270736636}
+{"type": "text", "text": " strongest", "timestamp": 1796270736769}
+{"type": "text", "text": " clue", "timestamp": 1796270736907}
+{"type": "text", "text": ":", "timestamp": 1796270740888}
+{"type": "text", "text": " H", "timestamp": 1796270740889}
+{"type": "text", "text": "airy", "timestamp": 1796270740890}
+{"type": "text", "text": "'s", "timestamp": 1796270740890}
+{"type": "text", "text": " outer", "timestamp": 1796270740890}
+{"type": "text", "text": " tail", "timestamp": 1796270740890}
+{"type": "text", "text": " is", "timestamp": 1796270740890}
+{"type": "text", "text": " typically", "timestamp": 1796270740890}
+{"type": "text", "text": " un", "timestamp": 1796270740890}
+{"type": "text", "text": "marked", "timestamp": 1796270740890}
+{"type": "text", "text": ".", "timestamp": 1796270740890}
+{"type": "text", "text": " Bill", "timestamp": 1796270740890}
+{"type": "text", "text": "-to", "timestamp": 1796270740890}
+{"type": "text", "text": "-head", "timestamp": 1796270740890}
+{"type": "text", "text": " ratio", "timestamp": 1796270740890}
+{"type": "text", "text": " confirms", "timestamp": 1796270740890}
+{"type": "text", "text": ";", "timestamp": 1796270740890}
+{"type": "text", "text": " both", "timestamp": 1796270740890}
+{"type": "text", "text": " species", "timestamp": 1796270740890}
+{"type": "text", "text": " occur", "timestamp": 1796270740890}
+{"type": "text", "text": " year", "timestamp": 1796270740890}
+{"type": "text", "text": "-round", "timestamp": 1796270740890}
+{"type": "text", "text": " at", "timestamp": 1796270740890}
+{"type": "text", "text": " feed", "timestamp": 1796270740890}
+{"type": "text", "text": "ers", "timestamp": 1796270740890}
+{"type": "text", "text": " here", "timestamp": 1796270740890}
+{"type": "text", "text": ".", "timestamp": 1796270740890}
+{"type": "text", "text": "Close", "timestamp": 1796270740890}
+{"type": "text", "text": " alternative", "timestamp": 1796270741021}
+{"type": "text", "text": ":", "timestamp": 1796270745704}
+{"type": "text", "text": " **", "timestamp": 1796270745706}
+{"type": "text", "text": "H", "timestamp": 1796270745706}
+{"type": "text", "text": "airy", "timestamp": 1796270745706}
+{"type": "text", "text": " Wood", "timestamp": 1796270745706}
+{"type": "text", "text": "pe", "timestamp": 1796270745706}
+{"type": "text", "text": "cker", "timestamp": 1796270745706}
+{"type": "text", "text": "**", "timestamp": 1796270745706}
+{"type": "text", "text": " (*", "timestamp": 1796270745706}
+{"type": "text", "text": "Dry", "timestamp": 1796270745706}
+{"type": "text", "text": "ob", "timestamp": 1796270745706}
+{"type": "text", "text": "ates", "timestamp": 1796270745706}
+{"type": "text", "text": " vil", "timestamp": 1796270745706}
+{"type": "text", "text": "los", "timestamp": 1796270745706}
+{"type": "text", "text": "us", "timestamp": 1796270745706}
+{"type": "text", "text": "*)", "timestamp": 1796270745706}
+{"type": "text", "text": " —", "timestamp": 1796270745706}
+{"type": "text", "text": " larger", "timestamp": 1796270745706}
+{"type": "text", "text": ",", "timestamp": 1796270745706}
+{"type": "text", "text": " longer", "timestamp": 1796270745706}
+{"type": "text", "text": " bill", "timestamp": 1796270745706}
+{"type": "text", "text": ",", "timestamp": 1796270745706}
+{"type": "text", "text": " white", "timestamp": 1796270745706}
+{"type": "text", "text": " outer", "timestamp": 1796270745706}
+{"type": "text", "text": " tail", "timestamp": 1796270745706}
+{"type": "text", "text": " usually", "timestamp": 1796270745706}
+{"type": "text", "text": " clean", "timestamp": 1796270745706}
+{"type": "text", "text": " of", "timestamp": 1796270745706}
+{"type": "text", "text": " dark", "timestamp": 1796270745706}
+{"type": "text", "text": " spots", "timestamp": 1796270745706}
+{"type": "text", "text": ".", "timestamp": 1796270745706}
+{"type": "text", "text": "D", "timestamp": 1796270745706}
+{"type": "text", "text": "istingu", "timestamp": 1796270745706}
+{"type": "text", "text": "ishing", "timestamp": 1796270745839}
+{"type": "text", "text": " question", "timestamp": 1796270745974}
+{"type": "text", "text": ":", "timestamp": 1796270748588}
+{"type": "text", "text": " In", "timestamp": 1796270748590}
+{"type": "text", "text": " a", "timestamp": 1796270748590}
+{"type": "text", "text": " clear", "timestamp": 1796270748590}
+{"type": "text", "text": " side", "timestamp": 1796270748590}
+{"type": "text", "text": " view", "timestamp": 1796270748590}
+{"type": "text", "text": ",", "timestamp": 1796270748590}
+{"type": "text", "text": " does", "timestamp": 1796270748590}
+{"type": "text", "text": " the", "timestamp": 1796270748590}
+{"type": "text", "text": " bill", "timestamp": 1796270748590}
+{"type": "text", "text": " look", "timestamp": 1796270748590}
+{"type": "text", "text": " very", "timestamp": 1796270748590}
+{"type": "text", "text": " short", "timestamp": 1796270748590}
+{"type": "text", "text": " relative", "timestamp": 1796270748590}
+{"type": "text", "text": " to", "timestamp": 1796270748590}
+{"type": "text", "text": " the", "timestamp": 1796270748590}
+{"type": "text", "text": " head", "timestamp": 1796270748590}
+{"type": "text", "text": "?", "timestamp": 1796270748590}
+{"type": "result", "session_id": "local-6e0ad38990c39a646e833e2b7794516368858749c2226dc58c38b2f7d0b583fe", "exit_code": 0, "text": "**Downy Woodpecker** (*Dryobates pubescens*) — black-and-white, tiny bill, dark spots on white outer tail feathers in Minnesota February. The tail marking is the strongest clue: Hairy's outer tail is typically unmarked. Bill-to-head ratio confirms; both species occur year-round at feeders here.\n\nClose alternative: **Hairy Woodpecker** (*Dryobates villosus*) — larger, longer bill, white outer tail usually clean of dark spots.\n\nDistinguishing question: In a clear side view, does the bill look very short relative to the head?", "tokens": {"input": 17521, "output": 927, "total": 18448, "cache_read": 13835, "cache_write": 0}, "duration_ms": 198441, "timestamp": 1796270748687}

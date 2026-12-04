@@ -1,0 +1,11 @@
+﻿{
+    "cases":  15,
+    "skill_sha256":  "D292D6F1A2CEF126CE480351BA4BFF855A65B1239542A290F400A915B9E9E7F1",
+    "method":  "Hermes CLI one-shot, fresh process and session per iteration",
+    "model":  "qwen3.5:4b",
+    "repeats":  5,
+    "temperature":  0.4,
+    "toolsets":  [
+                     "skills"
+                 ]
+}

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.gguf
+*.safetensors
+*.ckpt
+hermes-profile/
+**/hermes-profile/
+*.db
+*.db-*
+node_modules/
+*.log

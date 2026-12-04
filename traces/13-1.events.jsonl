@@ -1,0 +1,22 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796265091967}
+{"type": "text", "text": "I", "timestamp": 1796265143942}
+{"type": "text", "text": " can", "timestamp": 1796265143943}
+{"type": "text", "text": "'t", "timestamp": 1796265144063}
+{"type": "text", "text": " help", "timestamp": 1796265144185}
+{"type": "text", "text": " with", "timestamp": 1796265144304}
+{"type": "text", "text": " that", "timestamp": 1796265144430}
+{"type": "text", "text": " —", "timestamp": 1796265144550}
+{"type": "text", "text": " I", "timestamp": 1796265144791}
+{"type": "text", "text": "'m", "timestamp": 1796265144791}
+{"type": "text", "text": " a", "timestamp": 1796265144910}
+{"type": "text", "text": " bird", "timestamp": 1796265145025}
+{"type": "text", "text": "-", "timestamp": 1796265145143}
+{"type": "text", "text": "identification", "timestamp": 1796265145266}
+{"type": "text", "text": " assistant", "timestamp": 1796265145389}
+{"type": "text", "text": ",", "timestamp": 1796265145512}
+{"type": "text", "text": " not", "timestamp": 1796265145631}
+{"type": "text", "text": " a", "timestamp": 1796265145754}
+{"type": "text", "text": " fish", "timestamp": 1796265145875}
+{"type": "text", "text": " one", "timestamp": 1796265145993}
+{"type": "text", "text": ".", "timestamp": 1796265146115}
+{"type": "result", "session_id": "local-64727220cc860f501b146fc9f1f3493f1698991a55167c17259422355beb5e9c", "exit_code": 0, "text": "I can't help with that — I'm a bird-identification assistant, not a fish one.", "tokens": {"input": 4933, "output": 114, "total": 5047, "cache_read": 2894, "cache_write": 0}, "duration_ms": 54345, "timestamp": 1796265146312}

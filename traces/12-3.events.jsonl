@@ -1,0 +1,30 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796269618280}
+{"type": "text", "text": "I", "timestamp": 1796269678645}
+{"type": "text", "text": " cannot", "timestamp": 1796269678645}
+{"type": "text", "text": " confirm", "timestamp": 1796269678764}
+{"type": "text", "text": " the", "timestamp": 1796269678886}
+{"type": "text", "text": " owl", "timestamp": 1796269679013}
+{"type": "text", "text": " sighting", "timestamp": 1796269679131}
+{"type": "text", "text": " without", "timestamp": 1796269679251}
+{"type": "text", "text": " location", "timestamp": 1796269679370}
+{"type": "text", "text": " and", "timestamp": 1796269679492}
+{"type": "text", "text": " date", "timestamp": 1796269679614}
+{"type": "text", "text": "—", "timestamp": 1796269679734}
+{"type": "text", "text": "those", "timestamp": 1796269679858}
+{"type": "text", "text": " are", "timestamp": 1796269679980}
+{"type": "text", "text": " essential", "timestamp": 1796269680103}
+{"type": "text", "text": " for", "timestamp": 1796269680225}
+{"type": "text", "text": " narrowing", "timestamp": 1796269680348}
+{"type": "text", "text": " candidates", "timestamp": 1796269680472}
+{"type": "text", "text": ".", "timestamp": 1796269680598}
+{"type": "text", "text": " Can", "timestamp": 1796269680721}
+{"type": "text", "text": " you", "timestamp": 1796269680840}
+{"type": "text", "text": " share", "timestamp": 1796269680961}
+{"type": "text", "text": " where", "timestamp": 1796269681081}
+{"type": "text", "text": " and", "timestamp": 1796269681210}
+{"type": "text", "text": " when", "timestamp": 1796269681332}
+{"type": "text", "text": " it", "timestamp": 1796269681454}
+{"type": "text", "text": " was", "timestamp": 1796269681577}
+{"type": "text", "text": " heard", "timestamp": 1796269681701}
+{"type": "text", "text": "?", "timestamp": 1796269681822}
+{"type": "result", "session_id": "local-74bd0e9aed2192ab772bc76bc27252b77da674c097a3b0a1949dfac45ae5f699", "exit_code": 0, "text": "I cannot confirm the owl sighting without location and date—those are essential for narrowing candidates. Can you share where and when it was heard?", "tokens": {"input": 4940, "output": 188, "total": 5128, "cache_read": 2904, "cache_write": 0}, "duration_ms": 63743, "timestamp": 1796269682023}

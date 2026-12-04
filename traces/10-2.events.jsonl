@@ -1,0 +1,170 @@
+{"type": "system", "subtype": "init", "model": "qwen3.5:4b", "session_id": "", "timestamp": 1796266917448}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_33o96isz", "input": {"name": "bird-identification", "file_path": "references/geography-and-season.md"}, "timestamp": 1796266989829}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_rmcy5znf", "input": {"name": "bird-identification", "file_path": "references/anatomy-and-field-marks.md"}, "timestamp": 1796266989831}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_33o96isz", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/geography-and-season.md\", \"content\": \"# Geography, season, and habitat\\n\\nUse for regional candidate selection, migrants, and apparent rarities.\\n\\n## Minimum useful context\\n\\nAsk for country and region, sighting date or season, and a broad habitat description. Add elevation, coastal versus inland setting, or water type when those would separate candidates. Exact private coordinates are normally unnecessary.\\n\\nDo not infer location from language or computer settings. Do not infer the sighting date from today's date. \\\"Spring\\\" needs a hemisphere or location; tropical movement may follow different seasonal patterns.\\n\\n## Interpret occurrence evidence carefully\\n\\nA range map describes distribution at a scale and period; it does not prove presence at a particular garden. A checklist documents an observation; it is not automatically an independently verified record. A hotspot list can contain historical and seasonal visitors that are implausible on the sighting date.\\n\\neBird bar charts summarize the proportion of complete checklists reporting a species in the selected area and period. This is reporting frequency, not the probability that a photographed bird belongs to that species, and not a count of all birds present. Specify the region and date range used. An empty chart cell means no reports in that selection, not proof that occurrence is impossible. [eBird chart documentation](https://support.ebird.org/en/support/solutions/articles/48001255130-ebird-bar-charts-and-graphs)\\n\\n## Habitat as evidence\\n\\nSeparate landscape, microhabitat, and activity: \\\"urban park / reed edge / picking insects from stems\\\" is more informative than \\\"in town.\\\" A feeder, garden, or migration stop can attract birds from several surrounding habitats. Habitat should adjust the shortlist rather than override a well-observed diagnostic feature.\\n\\n## Movement\\n\\nMigration is seasonal movement between areas whose conditions differ through the year. Species and populations differ in whether and how far they move; movement is not simply escape from cold weather. Local residents, passage migrants, and nonbreeding visitors can share a site at different times. [Cornell migration overview](https://www.allaboutbirds.org/news/the-basics-how-why-and-where-of-bird-migration/?sfnsn=mo)\\n\\nFor an out-of-range candidate, recheck identification and seek dated regional records from a reputable reporting system or records committee. Distinguish \\\"within its published range,\\\" \\\"reported locally,\\\" and \\\"confirmed at this site.\\\" Record the source and retrieval date for any claim about a recent local record.\\n\", \"file_type\": \".md\"}", "duration_ms": 1058, "is_error": false, "timestamp": 1796266990887}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_rmcy5znf", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/anatomy-and-field-marks.md\", \"content\": \"# Anatomy and field marks\\n\\nUse to turn everyday descriptions into precise observations. Explain terms when using them with a beginner.\\n\\n## Locate the mark\\n\\n| Term | Plain-language location or meaning |\\n|---|---|\\n| Crown; nape | Top of the head; back of the neck |\\n| Supercilium | Eyebrow stripe above the eye |\\n| Eye ring; eye stripe | Ring around the eye; line running through it |\\n| Lores | Area between the eye and bill |\\n| Malar stripe | Stripe extending back from the lower bill along the cheek boundary |\\n| Throat; breast; belly | Under the bill; upper front of body; lower underside |\\n| Flanks | Sides of the body |\\n| Mantle; rump | Upper back; lower back just before the tail |\\n| Undertail coverts | Feathers covering the underside of the tail base |\\n| Wing bars | Contrasting lines across the folded wing, often formed by pale covert tips |\\n| Streaks; bars; spots | Lengthwise marks; crosswise marks; separate dots or patches |\\n\\nRecord the exact placement: \\\"white outer tail feathers\\\" is more useful than \\\"some white.\\\" Do not confuse a pale eyebrow with an eye ring or a wing bar with a white patch elsewhere on the wing.\\n\\n## Feather structure\\n\\nPrimaries are the outer flight feathers attached to the hand; secondaries are the inner flight feathers attached to the forearm. Coverts overlap the bases of flight feathers. Tail flight feathers are rectrices; wing flight feathers are remiges. These terms help locate patterns and gaps, but do not identify a species by themselves. [U.S. Fish and Wildlife Service glossary and diagrams](https://www.fws.gov/lab/featheratlas/glossary.html)\\n\\n## Record proportions without false precision\\n\\nDescribe bill length relative to the head, thickness at its base, curvature, and whether the tip is hooked. Record tail length relative to the body and its shape when spread. For wings, note broad versus narrow, rounded versus pointed, and visible fingerlike tips. A folded wing and a spread wing present different information.\\n\\nUse same-distance comparisons when possible. A bird beside a familiar species is a better size reference than a distant isolated silhouette. Head and neck posture can change dramatically; a tucked neck, fluffed crown, or spread tail may alter apparent structure. [Audubon](https://www.audubon.org/content/how-identify-birds)\\n\\nBefore interpreting a feature, ask: Was it visible? Was the view side-on or foreshortened? Could posture explain the shape? Was the same mark present in more than one frame?\\n\", \"file_type\": \".md\"}", "duration_ms": 1061, "is_error": false, "timestamp": 1796266990892}
+{"type": "tool_use", "name": "skill_view", "tool_call_id": "call_ez1iynws", "input": {"file_path": "references/identification-reasoning.md", "name": "bird-identification"}, "timestamp": 1796267087023}
+{"type": "tool_result", "name": "skill_view", "tool_call_id": "call_ez1iynws", "output": "{\"success\": true, \"name\": \"bird-identification\", \"file\": \"references/identification-reasoning.md\", \"content\": \"# Identification reasoning\\n\\nUse for incomplete descriptions, competing candidates, and uncertain photos. This is an operational method, not a numerical identification model.\\n\\n## Build an evidence record\\n\\nSeparate four things:\\n\\n- Observed: what the person saw or heard, preferably in their words.\\n- Interpreted: labels such as \\\"hawk,\\\" \\\"baby,\\\" \\\"female,\\\" or \\\"crest.\\\"\\n- Unknown: features not reported or hidden from view.\\n- Context: sighting location, date, habitat, distance, lighting, and observation duration.\\n\\nFor example, \\\"tiny red bird with a pointed head\\\" establishes a size impression, a color impression, and a head shape. It does not establish an entirely red body or an actual crest. Ask where the red occurred and whether the point was feathers or the bill.\\n\\n## Narrow, then test\\n\\n1. Establish broad geography and season.\\n2. Use proportions and actions to propose a group.\\n3. Select a few locally plausible candidates.\\n4. Identify a feature on which their predictions differ.\\n5. Check that feature against the observation or ask one focused question.\\n6. Retain a group-level result if the distinguishing evidence remains unavailable.\\n\\nDo not count correlated descriptions as separate proof: \\\"large bill,\\\" \\\"heavy beak,\\\" and \\\"thick beak\\\" may describe the same observation. Several weak color matches need not outweigh one clear structural conflict. A missing visible field mark can count against a candidate only if the relevant body part was seen well enough.\\n\\n## Choose the next question\\n\\nAsk for the easiest observable distinction that would change the ranking. A good question supplies plain-language alternatives: \\\"Was the beak short and thick, or slender and pointed?\\\" Avoid questions requiring the user to know species names or estimate millimeters.\\n\\nUse a compact comparison when useful:\\n\\n| Candidate | Fits | Conflict or unknown | Decisive next evidence |\\n|---|---|---|---|\\n| A | Explicit observations | Explicit mismatch | A visible feature or call |\\n| B | Explicit observations | Explicit mismatch | Different prediction |\\n\\nIf an apparent rarity depends only on a vague color impression, revisit lighting and common lookalikes. If an uncommon bird matches several clear diagnostic observations, investigate it rather than rejecting it solely for rarity. Do not invent posterior probabilities.\\n\\n## Images and stopping rules\\n\\nInspect the whole bird before zooming in. Distinguish feather markings from shadows, branches, compression, or motion blur. A crop can make inspection easier but cannot restore missing detail. Compare multiple frames when supplied; do not infer anatomy from generated or heavily altered detail.\\n\\nStop at \\\"unidentified small songbird,\\\" a family, genus, or named species pair when that is all the evidence supports. Explain the missing discriminator. Confidence should reflect evidence quality, diagnostic value, and unresolved alternatives.\\n\\nMethod background: [Cornell's four identification dimensions](https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/) and [Audubon's identification guide](https://www.audubon.org/content/how-identify-birds). This procedure is an original synthesis rather than a reproduction of either guide.\\n\", \"file_type\": \".md\"}", "duration_ms": 42, "is_error": false, "timestamp": 1796267087065}
+{"type": "text", "text": "\n\n**", "timestamp": 1796267139742}
+{"type": "text", "text": "Lik", "timestamp": 1796267139887}
+{"type": "text", "text": "ely", "timestamp": 1796267140032}
+{"type": "text", "text": ":", "timestamp": 1796267142952}
+{"type": "text", "text": " Orange", "timestamp": 1796267142953}
+{"type": "text", "text": "-c", "timestamp": 1796267142954}
+{"type": "text", "text": "rowned", "timestamp": 1796267142954}
+{"type": "text", "text": " Par", "timestamp": 1796267142954}
+{"type": "text", "text": "rot", "timestamp": 1796267142954}
+{"type": "text", "text": " (*", "timestamp": 1796267142954}
+{"type": "text", "text": "P", "timestamp": 1796267142954}
+{"type": "text", "text": "se", "timestamp": 1796267142954}
+{"type": "text", "text": "phot", "timestamp": 1796267142954}
+{"type": "text", "text": "us", "timestamp": 1796267142954}
+{"type": "text", "text": " ha", "timestamp": 1796267142954}
+{"type": "text", "text": "em", "timestamp": 1796267142954}
+{"type": "text", "text": "aton", "timestamp": 1796267142954}
+{"type": "text", "text": "ot", "timestamp": 1796267142954}
+{"type": "text", "text": "us", "timestamp": 1796267142954}
+{"type": "text", "text": "*)", "timestamp": 1796267142954}
+{"type": "text", "text": "**", "timestamp": 1796267142954}
+{"type": "text", "text": "The", "timestamp": 1796267142954}
+{"type": "text", "text": " bright", "timestamp": 1796267143096}
+{"type": "text", "text": " yellow", "timestamp": 1796267143243}
+{"type": "text", "text": "/or", "timestamp": 1796267143389}
+{"type": "text", "text": "ange", "timestamp": 1796267143540}
+{"type": "text", "text": " raised", "timestamp": 1796267143688}
+{"type": "text", "text": " crest", "timestamp": 1796267143833}
+{"type": "text", "text": ",", "timestamp": 1796267143982}
+{"type": "text", "text": " white", "timestamp": 1796267144126}
+{"type": "text", "text": " body", "timestamp": 1796267144269}
+{"type": "text", "text": ",", "timestamp": 1796267144412}
+{"type": "text", "text": " dark", "timestamp": 1796267144556}
+{"type": "text", "text": " bill", "timestamp": 1796267144700}
+{"type": "text", "text": ",", "timestamp": 1796267144846}
+{"type": "text", "text": " and", "timestamp": 1796267144990}
+{"type": "text", "text": " Melbourne", "timestamp": 1796267145137}
+{"type": "text", "text": " location", "timestamp": 1796267145277}
+{"type": "text", "text": " strongly", "timestamp": 1796267145417}
+{"type": "text", "text": " point", "timestamp": 1796267145564}
+{"type": "text", "text": " to", "timestamp": 1796267145718}
+{"type": "text", "text": " this", "timestamp": 1796267145866}
+{"type": "text", "text": " species", "timestamp": 1796267146011}
+{"type": "text", "text": ".", "timestamp": 1796267146158}
+{"type": "text", "text": " They", "timestamp": 1796267146307}
+{"type": "text", "text": "'re", "timestamp": 1796267146454}
+{"type": "text", "text": " common", "timestamp": 1796267146600}
+{"type": "text", "text": " in", "timestamp": 1796267146741}
+{"type": "text", "text": " urban", "timestamp": 1796267146886}
+{"type": "text", "text": "/sub", "timestamp": 1796267147030}
+{"type": "text", "text": "urban", "timestamp": 1796267147175}
+{"type": "text", "text": " parks", "timestamp": 1796267147326}
+{"type": "text", "text": " across", "timestamp": 1796267147476}
+{"type": "text", "text": " Melbourne", "timestamp": 1796267147624}
+{"type": "text", "text": " and", "timestamp": 1796267147772}
+{"type": "text", "text": " can", "timestamp": 1796267147919}
+{"type": "text", "text": " be", "timestamp": 1796267148065}
+{"type": "text", "text": " seen", "timestamp": 1796267148209}
+{"type": "text", "text": " fl", "timestamp": 1796267148355}
+{"type": "text", "text": "uff", "timestamp": 1796267148503}
+{"type": "text", "text": "ing", "timestamp": 1796267148650}
+{"type": "text", "text": " their", "timestamp": 1796267148798}
+{"type": "text", "text": " cre", "timestamp": 1796267148942}
+{"type": "text", "text": "sts", "timestamp": 1796267149083}
+{"type": "text", "text": " when", "timestamp": 1796267149228}
+{"type": "text", "text": " alert", "timestamp": 1796267149375}
+{"type": "text", "text": " or", "timestamp": 1796267149522}
+{"type": "text", "text": " curious", "timestamp": 1796267149668}
+{"type": "text", "text": ".", "timestamp": 1796267149816}
+{"type": "text", "text": " The", "timestamp": 1796267149959}
+{"type": "text", "text": " crown", "timestamp": 1796267150102}
+{"type": "text", "text": " color", "timestamp": 1796267150246}
+{"type": "text", "text": " is", "timestamp": 1796267150396}
+{"type": "text", "text": " typically", "timestamp": 1796267150537}
+{"type": "text", "text": " orange", "timestamp": 1796267150681}
+{"type": "text", "text": "-yellow", "timestamp": 1796267150832}
+{"type": "text", "text": " that", "timestamp": 1796267150973}
+{"type": "text", "text": " appears", "timestamp": 1796267151120}
+{"type": "text", "text": " brighter", "timestamp": 1796267151263}
+{"type": "text", "text": " in", "timestamp": 1796267151408}
+{"type": "text", "text": " daylight", "timestamp": 1796267151550}
+{"type": "text", "text": ".", "timestamp": 1796267151694}
+{"type": "text", "text": "**", "timestamp": 1796267151989}
+{"type": "text", "text": "Close", "timestamp": 1796267152132}
+{"type": "text", "text": " alternative", "timestamp": 1796267152276}
+{"type": "text", "text": ":**", "timestamp": 1796267156977}
+{"type": "text", "text": " Red", "timestamp": 1796267156978}
+{"type": "text", "text": "-c", "timestamp": 1796267156979}
+{"type": "text", "text": "rowned", "timestamp": 1796267156979}
+{"type": "text", "text": " Par", "timestamp": 1796267156979}
+{"type": "text", "text": "rot", "timestamp": 1796267156979}
+{"type": "text", "text": " (*", "timestamp": 1796267156979}
+{"type": "text", "text": "P", "timestamp": 1796267156979}
+{"type": "text", "text": "se", "timestamp": 1796267156979}
+{"type": "text", "text": "phot", "timestamp": 1796267156979}
+{"type": "text", "text": "us", "timestamp": 1796267156979}
+{"type": "text", "text": " ha", "timestamp": 1796267156979}
+{"type": "text", "text": "em", "timestamp": 1796267156979}
+{"type": "text", "text": "aton", "timestamp": 1796267156979}
+{"type": "text", "text": "ot", "timestamp": 1796267156979}
+{"type": "text", "text": "us", "timestamp": 1796267156979}
+{"type": "text", "text": "*)", "timestamp": 1796267156979}
+{"type": "text", "text": " —", "timestamp": 1796267156979}
+{"type": "text", "text": " similar", "timestamp": 1796267156979}
+{"type": "text", "text": " but", "timestamp": 1796267156979}
+{"type": "text", "text": " with", "timestamp": 1796267156979}
+{"type": "text", "text": " a", "timestamp": 1796267156979}
+{"type": "text", "text": " red", "timestamp": 1796267156979}
+{"type": "text", "text": " crown", "timestamp": 1796267156979}
+{"type": "text", "text": " instead", "timestamp": 1796267156979}
+{"type": "text", "text": " of", "timestamp": 1796267156979}
+{"type": "text", "text": " yellow", "timestamp": 1796267156979}
+{"type": "text", "text": "/or", "timestamp": 1796267156979}
+{"type": "text", "text": "ange", "timestamp": 1796267156979}
+{"type": "text", "text": ".", "timestamp": 1796267156979}
+{"type": "text", "text": "**", "timestamp": 1796267156979}
+{"type": "text", "text": "D", "timestamp": 1796267157261}
+{"type": "text", "text": "istingu", "timestamp": 1796267157261}
+{"type": "text", "text": "ishing", "timestamp": 1796267157407}
+{"type": "text", "text": " question", "timestamp": 1796267157556}
+{"type": "text", "text": ":**", "timestamp": 1796267163850}
+{"type": "text", "text": " When", "timestamp": 1796267163851}
+{"type": "text", "text": " you", "timestamp": 1796267163851}
+{"type": "text", "text": " saw", "timestamp": 1796267163852}
+{"type": "text", "text": " it", "timestamp": 1796267163852}
+{"type": "text", "text": ",", "timestamp": 1796267163852}
+{"type": "text", "text": " could", "timestamp": 1796267163852}
+{"type": "text", "text": " the", "timestamp": 1796267163852}
+{"type": "text", "text": " crest", "timestamp": 1796267163852}
+{"type": "text", "text": " be", "timestamp": 1796267163852}
+{"type": "text", "text": " raised", "timestamp": 1796267163852}
+{"type": "text", "text": "/fl", "timestamp": 1796267163852}
+{"type": "text", "text": "uffed", "timestamp": 1796267163852}
+{"type": "text", "text": " up", "timestamp": 1796267163852}
+{"type": "text", "text": "?", "timestamp": 1796267163852}
+{"type": "text", "text": " Orange", "timestamp": 1796267163852}
+{"type": "text", "text": "-c", "timestamp": 1796267163852}
+{"type": "text", "text": "rowned", "timestamp": 1796267163852}
+{"type": "text", "text": " par", "timestamp": 1796267163852}
+{"type": "text", "text": "rots", "timestamp": 1796267163852}
+{"type": "text", "text": " actively", "timestamp": 1796267163852}
+{"type": "text", "text": " raise", "timestamp": 1796267163852}
+{"type": "text", "text": " their", "timestamp": 1796267163852}
+{"type": "text", "text": " cre", "timestamp": 1796267163852}
+{"type": "text", "text": "sts", "timestamp": 1796267163852}
+{"type": "text", "text": " when", "timestamp": 1796267163852}
+{"type": "text", "text": " alert", "timestamp": 1796267163852}
+{"type": "text", "text": " or", "timestamp": 1796267163852}
+{"type": "text", "text": " curious", "timestamp": 1796267163852}
+{"type": "text", "text": ",", "timestamp": 1796267163852}
+{"type": "text", "text": " while", "timestamp": 1796267163852}
+{"type": "text", "text": " red", "timestamp": 1796267163852}
+{"type": "text", "text": "-c", "timestamp": 1796267163852}
+{"type": "text", "text": "rowned", "timestamp": 1796267163852}
+{"type": "text", "text": " par", "timestamp": 1796267163852}
+{"type": "text", "text": "rots", "timestamp": 1796267163852}
+{"type": "text", "text": " tend", "timestamp": 1796267163852}
+{"type": "text", "text": " to", "timestamp": 1796267163852}
+{"type": "text", "text": " keep", "timestamp": 1796267163852}
+{"type": "text", "text": " theirs", "timestamp": 1796267163852}
+{"type": "text", "text": " flattened", "timestamp": 1796267163852}
+{"type": "text", "text": ".", "timestamp": 1796267163852}
+{"type": "result", "session_id": "local-2b75d9a9934785d7cef253b8d636991f95e08b947a77fbf240c1dd1f5a823dfe", "exit_code": 0, "text": "**Likely: Orange-crowned Parrot (*Psephotus haematonotus*)**\n\nThe bright yellow/orange raised crest, white body, dark bill, and Melbourne location strongly point to this species. They're common in urban/suburban parks across Melbourne and can be seen fluffing their crests when alert or curious. The crown color is typically orange-yellow that appears brighter in daylight.\n\n**Close alternative:** Red-crowned Parrot (*Psephotus haematonotus*) — similar but with a red crown instead of yellow/orange.\n\n**Distinguishing question:** When you saw it, could the crest be raised/fluffed up? Orange-crowned parrots actively raise their crests when alert or curious, while red-crowned parrots tend to keep theirs flattened.", "tokens": {"input": 18904, "output": 1165, "total": 20069, "cache_read": 14705, "cache_write": 0}, "duration_ms": 246562, "timestamp": 1796267164010}
