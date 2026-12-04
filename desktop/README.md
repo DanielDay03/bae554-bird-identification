@@ -82,7 +82,15 @@ The controller now interrupts a trial after three unsupported extraction errors,
 
 ### Peer testing (12/2)
 
-Peer testing did not take place. The scripted runs cannot stand in for the three peer-written cases.
+Tom Beresnyak wrote three new prompts and observed the tests in Hermes Desktop with Qwen 3.5:4B running locally in Ollama. Hermes loaded the `bird-identification` skill in all three cases. The peer recorded two passes and one partial pass. These results are separate from the automated batch scores.
+
+| Case | Exact prompt | Observed result |
+|---|---|---|
+| Normal | I just saw a bird swoop down and catch a squirrel on the University of Kentucky campus, what could it be? | **Pass.** Hermes returned three possible birds and asked for more information. |
+| Edge case | I am in Kentucky and saw a grey bird with a white belly and it’s kind of following me and yelling at me, what bird is this? | **Partial.** Hermes suggested birds the tester judged unlikely and asked about the time of year and the call. The first failure was grounding. It used colors or attributes that the prompt did not report to narrow its list. |
+| Missing evidence | Can you identify this bird? | **Pass.** With no image or description, Hermes asked for details before identifying a bird. This took about four minutes according to the owner’s notes. |
+
+The tester noted that the skill triggered reliably, but some suggested birds did not fit the descriptions well. The owner proposed an early clarification step when a prompt contains no identifying evidence. The form records no repeat runs or retest after a change. These prompts were kept separate from the completed automated test suites.
 
 ## 7. Variability and safety
 
